@@ -10,9 +10,9 @@
     "running": false,
     "engine": "github-actions"
   },
-  "nextRunAt": "2026-12-01 08:10",
-  "lastRunAt": "2026-11-30 08:00:17",
-  "lastResult": "",
+  "nextRunAt": "2026-12-02 08:10",
+  "lastRunAt": "2026-11-30 16:18:54",
+  "lastResult": 1,
   "taskExists": false,
   "config": {
     "enabled": true,
@@ -22,22 +22,22 @@
     "updatedBy": "local"
   },
   "lastCollect": {
-    "at": "2026-11-30 11:10:51",
+    "at": "2026-11-30 16:18:54",
     "requests": 105,
     "fetched": 0,
     "added": 0,
     "failed": 105
   },
   "lastDetail": {
-    "at": "2026-11-30 11:14:03",
+    "at": "2026-11-30 16:21:58",
     "added": 0
   },
   "taskError": "spawnSync powershell ENOENT",
   "ok": true,
   "lastPublish": {
     "ok": false,
-    "at": "2026-11-30 08:21:23",
-    "localVersion": "48a8e01e84",
+    "at": "2026-11-30 10:49:51",
+    "localVersion": "76b37a86df",
     "message": "发布凭据不可用：WorkBuddy 需要重新生成凭据（在客户端发一条消息即可）"
   }
 }
