@@ -1,28 +1,28 @@
 {
   "summary": {
-    "generatedAt": "2026-12-01T16:17:40.870Z",
-    "total": 1239,
-    "rawTotal": 5635,
-    "withUrl": 1239,
+    "generatedAt": "2026-12-02T21:59:00.025Z",
+    "total": 1231,
+    "rawTotal": 5631,
+    "withUrl": 1231,
     "blockedCount": 23,
     "govCount": 11,
-    "otherCount": 1205,
+    "otherCount": 1197,
     "note": "被标红的域名是聚合站付费墙，打开也看不到正文，这是时间/金额字段补不全的根本原因"
   },
   "completeness": {
-    "total": 1239,
-    "bidDeadline": 1239,
+    "total": 1231,
+    "bidDeadline": 1231,
     "bidStart": 246,
-    "docDeadline": 154,
+    "docDeadline": 153,
     "budget": 25,
-    "body": 1221,
-    "region": 1236,
-    "sourceUrl": 1239
+    "body": 1213,
+    "region": 1228,
+    "sourceUrl": 1231
   },
   "hosts": [
     {
       "host": "eproport.crecgec.com",
-      "count": 323,
+      "count": 319,
       "blocked": false,
       "hasUrl": true
     },
@@ -94,7 +94,7 @@
     },
     {
       "host": "ecp.sgcc.com.cn",
-      "count": 19,
+      "count": 17,
       "blocked": false,
       "hasUrl": true
     },
@@ -159,12 +159,6 @@
       "hasUrl": true
     },
     {
-      "host": "hlzc.chinaconch.com",
-      "count": 9,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
       "host": "bid.xkjt.net",
       "count": 8,
       "blocked": false,
@@ -177,13 +171,13 @@
       "hasUrl": true
     },
     {
-      "host": "www.csscbidding.com",
-      "count": 7,
+      "host": "hlzc.chinaconch.com",
+      "count": 8,
       "blocked": false,
       "hasUrl": true
     },
     {
-      "host": "quotation.daqihui.com",
+      "host": "www.csscbidding.com",
       "count": 7,
       "blocked": false,
       "hasUrl": true
@@ -214,6 +208,12 @@
     },
     {
       "host": "cg.95306.cn",
+      "count": 6,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "quotation.daqihui.com",
       "count": 6,
       "blocked": false,
       "hasUrl": true
