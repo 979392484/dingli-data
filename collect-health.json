@@ -1,52 +1,52 @@
 {
   "summary": {
-    "generatedAt": "2026-12-02T21:59:00.025Z",
-    "total": 1231,
-    "rawTotal": 5631,
-    "withUrl": 1231,
-    "blockedCount": 23,
+    "generatedAt": "2026-12-04T01:24:21.403Z",
+    "total": 1129,
+    "rawTotal": 5617,
+    "withUrl": 1129,
+    "blockedCount": 4,
     "govCount": 11,
-    "otherCount": 1197,
+    "otherCount": 1114,
     "note": "被标红的域名是聚合站付费墙，打开也看不到正文，这是时间/金额字段补不全的根本原因"
   },
   "completeness": {
-    "total": 1231,
-    "bidDeadline": 1231,
-    "bidStart": 246,
-    "docDeadline": 153,
-    "budget": 25,
-    "body": 1213,
-    "region": 1228,
-    "sourceUrl": 1231
+    "total": 1129,
+    "bidDeadline": 1129,
+    "bidStart": 228,
+    "docDeadline": 145,
+    "budget": 22,
+    "body": 1122,
+    "region": 1126,
+    "sourceUrl": 1129
   },
   "hosts": [
     {
       "host": "eproport.crecgec.com",
-      "count": 319,
+      "count": 304,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "ec.sinopec.com",
-      "count": 116,
+      "count": 102,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "www.crccep.cn",
-      "count": 86,
+      "count": 80,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "bid.zyepp.com",
-      "count": 76,
+      "count": 71,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "www.cnncecp.com",
-      "count": 62,
+      "count": 59,
       "blocked": false,
       "hasUrl": true
     },
@@ -58,61 +58,37 @@
     },
     {
       "host": "sp.iccec.cn",
-      "count": 46,
+      "count": 42,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "bid.ansteel.cn",
-      "count": 31,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "huashi.tfygcgfw.com",
       "count": 30,
       "blocked": false,
       "hasUrl": true
     },
     {
+      "host": "huashi.tfygcgfw.com",
+      "count": 29,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
       "host": "ltzxgl.com.cn",
-      "count": 27,
+      "count": 26,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "bidding.epec.com",
-      "count": 22,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "www.zhiliaobiaoxun.com",
       "count": 21,
-      "blocked": true,
-      "hasUrl": true
-    },
-    {
-      "host": "ecp.sgcc.com.cn",
-      "count": 17,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "www.bidding.csg.cn",
-      "count": 15,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "www.chnenergybidding.com.cn",
       "count": 14,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "www.jczh.com",
-      "count": 13,
       "blocked": false,
       "hasUrl": true
     },
@@ -123,19 +99,25 @@
       "hasUrl": true
     },
     {
+      "host": "www.chnenergybidding.com.cn",
+      "count": 11,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
       "host": "www.njxic.com",
       "count": 11,
       "blocked": false,
       "hasUrl": true
     },
     {
-      "host": "ecp.chinasalt.com.cn",
+      "host": "ecsg.com.cn",
       "count": 10,
       "blocked": false,
       "hasUrl": true
     },
     {
-      "host": "ecsg.com.cn",
+      "host": "ecp.sgcc.com.cn",
       "count": 10,
       "blocked": false,
       "hasUrl": true
@@ -147,7 +129,13 @@
       "hasUrl": true
     },
     {
-      "host": "gaineasy.cn",
+      "host": "ecp.chinasalt.com.cn",
+      "count": 9,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "www.jczh.com",
       "count": 9,
       "blocked": false,
       "hasUrl": true
@@ -165,13 +153,13 @@
       "hasUrl": true
     },
     {
-      "host": "www.etrading.cn",
+      "host": "gaineasy.cn",
       "count": 8,
       "blocked": false,
       "hasUrl": true
     },
     {
-      "host": "hlzc.chinaconch.com",
+      "host": "www.etrading.cn",
       "count": 8,
       "blocked": false,
       "hasUrl": true
@@ -189,8 +177,8 @@
       "hasUrl": true
     },
     {
-      "host": "www.ejy365.com",
-      "count": 6,
+      "host": "hlzc.chinaconch.com",
+      "count": 7,
       "blocked": false,
       "hasUrl": true
     },
@@ -267,12 +255,6 @@
       "hasUrl": true
     },
     {
-      "host": "www.qdygcg.com",
-      "count": 4,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
       "host": "iscmdzzb.pipechina.com.cn",
       "count": 4,
       "blocked": false,
@@ -297,13 +279,7 @@
       "hasUrl": true
     },
     {
-      "host": "cg.aceg.com.cn",
-      "count": 3,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "srm.catarc.ac.cn",
+      "host": "www.qdygcg.com",
       "count": 3,
       "blocked": false,
       "hasUrl": true
@@ -341,6 +317,18 @@
     {
       "host": "www.lecaiyun.com",
       "count": 3,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "www.zhiliaobiaoxun.com",
+      "count": 2,
+      "blocked": true,
+      "hasUrl": true
+    },
+    {
+      "host": "www.ejy365.com",
+      "count": 2,
       "blocked": false,
       "hasUrl": true
     },
@@ -387,12 +375,6 @@
       "hasUrl": true
     },
     {
-      "host": "zb.chinaccsscm.cn",
-      "count": 2,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
       "host": "ec.minmetals.com.cn",
       "count": 2,
       "blocked": false,
@@ -406,6 +388,12 @@
     },
     {
       "host": "www.xmszzc.com",
+      "count": 2,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "srm.catarc.ac.cn",
       "count": 2,
       "blocked": false,
       "hasUrl": true
@@ -435,6 +423,12 @@
       "hasUrl": true
     },
     {
+      "host": "cg.aceg.com.cn",
+      "count": 1,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
       "host": "xn--kpr97vxpdltgu77c60f.xn--wlqt9jkzcgs7a4y3bw2i.com",
       "count": 1,
       "blocked": false,
@@ -442,24 +436,6 @@
     },
     {
       "host": "ebidding.sinopec.com",
-      "count": 1,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "www.xjygcg.com",
-      "count": 1,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "eps.qlssn.com",
-      "count": 1,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "ebidding.hebtig.com",
       "count": 1,
       "blocked": false,
       "hasUrl": true
@@ -477,19 +453,7 @@
       "hasUrl": true
     },
     {
-      "host": "www.hibidding.com",
-      "count": 1,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
       "host": "cmjt.tfygcgfw.com",
-      "count": 1,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "www.gsnhcg.com",
       "count": 1,
       "blocked": false,
       "hasUrl": true
@@ -646,6 +610,12 @@
     },
     {
       "host": "portal.lubanec.com",
+      "count": 1,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "zb.chinaccsscm.cn",
       "count": 1,
       "blocked": false,
       "hasUrl": true
