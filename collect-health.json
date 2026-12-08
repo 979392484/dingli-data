@@ -1,40 +1,40 @@
 {
   "summary": {
-    "generatedAt": "2026-12-07T08:18:02.404Z",
-    "total": 1021,
-    "rawTotal": 5563,
-    "withUrl": 1021,
+    "generatedAt": "2026-12-08T11:13:03.067Z",
+    "total": 1007,
+    "rawTotal": 5561,
+    "withUrl": 1007,
     "blockedCount": 3,
     "govCount": 9,
-    "otherCount": 1009,
+    "otherCount": 995,
     "note": "被标红的域名是聚合站付费墙，打开也看不到正文，这是时间/金额字段补不全的根本原因"
   },
   "completeness": {
-    "total": 1021,
-    "bidDeadline": 1021,
-    "bidStart": 211,
-    "docDeadline": 134,
+    "total": 1007,
+    "bidDeadline": 1007,
+    "bidStart": 210,
+    "docDeadline": 131,
     "budget": 17,
-    "body": 1018,
-    "region": 1019,
-    "sourceUrl": 1021
+    "body": 1004,
+    "region": 1005,
+    "sourceUrl": 1007
   },
   "hosts": [
     {
       "host": "eproport.crecgec.com",
-      "count": 275,
+      "count": 271,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "ec.sinopec.com",
-      "count": 94,
+      "count": 92,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "www.crccep.cn",
-      "count": 74,
+      "count": 71,
       "blocked": false,
       "hasUrl": true
     },
@@ -46,7 +46,7 @@
     },
     {
       "host": "www.cnncecp.com",
-      "count": 56,
+      "count": 55,
       "blocked": false,
       "hasUrl": true
     },
@@ -129,13 +129,13 @@
       "hasUrl": true
     },
     {
-      "host": "www.youzhicai.com",
-      "count": 8,
+      "host": "www.csscbidding.com",
+      "count": 7,
       "blocked": false,
       "hasUrl": true
     },
     {
-      "host": "www.csscbidding.com",
+      "host": "www.youzhicai.com",
       "count": 7,
       "blocked": false,
       "hasUrl": true
@@ -171,18 +171,6 @@
       "hasUrl": true
     },
     {
-      "host": "ecp.chinasalt.com.cn",
-      "count": 6,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
-      "host": "quotation.daqihui.com",
-      "count": 6,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
       "host": "www.etrading.cn",
       "count": 6,
       "blocked": false,
@@ -208,6 +196,12 @@
     },
     {
       "host": "cg.95306.cn",
+      "count": 5,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "ecp.chinasalt.com.cn",
       "count": 5,
       "blocked": false,
       "hasUrl": true
@@ -250,6 +244,12 @@
     },
     {
       "host": "scny.tfygcgfw.com",
+      "count": 4,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "quotation.daqihui.com",
       "count": 4,
       "blocked": false,
       "hasUrl": true
