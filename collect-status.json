@@ -10,8 +10,8 @@
     "running": false,
     "engine": "github-actions"
   },
-  "nextRunAt": "2026-12-11 08:10",
-  "lastRunAt": "2026-12-09 19:26:45",
+  "nextRunAt": "2026-12-12 08:10",
+  "lastRunAt": "2026-12-10 22:38:50",
   "lastResult": 1,
   "taskExists": false,
   "config": {
@@ -22,14 +22,14 @@
     "updatedBy": "local"
   },
   "lastCollect": {
-    "at": "2026-12-09 19:26:45",
+    "at": "2026-12-10 22:38:50",
     "requests": 105,
     "fetched": 0,
     "added": 0,
     "failed": 105
   },
   "lastDetail": {
-    "at": "2026-12-09 19:29:38",
+    "at": "2026-12-10 22:41:39",
     "added": 0
   },
   "taskError": "spawnSync powershell ENOENT",
