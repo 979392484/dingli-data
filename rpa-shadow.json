@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T04:02:51.670Z",
+ "generatedAt": "2026-12-15T04:10:04.128Z",
  "version": 1,
  "phase": "shadow_test",
  "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
@@ -14,18 +14,18 @@
   }
  },
  "metrics": {
-  "requests": 3,
+  "requests": 1,
   "success": 0,
   "failed": 0,
   "captchaCount": 0,
   "loginCount": 0,
-  "fetched": 0,
-  "kept": 0,
-  "filtered": 0,
+  "fetched": 5,
+  "kept": 2,
+  "filtered": 3,
   "dupSkipped": 0,
   "sources": 7,
   "enabledSources": 1,
-  "lastRunAt": "2026-12-15T04:02:51.082Z"
+  "lastRunAt": "2026-12-15T03:45:00.170Z"
  },
  "sources": [
   {
@@ -67,29 +67,29 @@
    "adapter": "ccgp",
    "circuit": {
     "state": "open",
-    "until": "2026-12-15T04:32:51.079Z",
+    "until": "2026-12-15T04:10:27.534Z",
     "lastError": "RATE_LIMITED",
     "failStreak": 0,
     "cooldownMs": 1800000
    },
    "lastRun": {
-    "runId": "rpa-20261215035846-205e19",
-    "startedAt": "2026-12-15T03:58:46.219Z",
-    "finishedAt": "2026-12-15T04:02:51.082Z",
-    "state": "stopped",
-    "requests": 3,
+    "runId": "rpa-20261215034500-b2daa7",
+    "startedAt": "2026-12-15T03:45:00.051Z",
+    "finishedAt": "2026-12-15T03:45:00.170Z",
+    "state": "ok",
+    "requests": 1,
     "success": 0,
     "failed": 0,
     "captchaCount": 0,
     "loginCount": 0,
-    "fetched": 0,
-    "kept": 0,
-    "filtered": 0,
+    "fetched": 5,
+    "kept": 2,
+    "filtered": 3,
     "dupSkipped": 0,
-    "stopReason": "CIRCUIT_OPEN：连续风控失败，暂停该源",
+    "stopReason": "",
     "error": ""
    },
-   "lastRunAt": "2026-12-15T04:02:51.082Z",
+   "lastRunAt": "2026-12-15T03:45:00.170Z",
    "notes": "2026-12-15 实测：首请求正常返回 22 条；连续快速请求会被返回「您的访问过于频繁」（200 短页）→ 必须限速 + 熔断 + 退避；详情页在 www.ccgp.gov.cn 域名。"
   },
   {
@@ -213,13 +213,278 @@
    "notes": "P2 模板：按实际站点填 listUrl + selectors 后打开。"
   }
  ],
- "samples": [],
+ "samples": [
+  {
+   "id": 5,
+   "runId": "rpa-20261215034500-b2daa7",
+   "sourceKey": "ccgp",
+   "sourceName": "中国政府采购网",
+   "level": "P0",
+   "mode": "shadow_test",
+   "channel": "rpa_scrapling",
+   "title": "某供电公司环网柜及箱式变电站采购项目招标公告",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261213_1005.htm",
+   "sourcePlatform": "中国政府采购网",
+   "publishedAt": "2026-12-13",
+   "cleanStatus": "kept",
+   "rejectKey": "",
+   "rejectLabel": "",
+   "fields": {
+    "projectName": "某供电公司环网柜及箱式变电站采购项目招标公告",
+    "noticeType": "已识别",
+    "purchaser": "",
+    "region": "",
+    "budget": "",
+    "docDeadline": "2026-12-20",
+    "bidDeadline": "",
+    "body": "采购环网柜 20 面、箱式变电站 5 座，预算金额 5200000 元，报名截止时间：2026-12-20 17:00。",
+    "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261213_1005.htm",
+    "platform": "中国政府采购网"
+   },
+   "fieldScore": {
+    "projectName": true,
+    "noticeType": true,
+    "purchaser": false,
+    "region": false,
+    "budget": false,
+    "docDeadline": true,
+    "bidDeadline": false,
+    "body": true,
+    "url": true,
+    "platform": true
+   },
+   "fieldsMissing": [
+    "purchaser",
+    "region",
+    "budget",
+    "bidDeadline"
+   ],
+   "decision": "available",
+   "decisionBy": "979392484@qq.com",
+   "decisionAt": "2026-12-15T03:47:01.497Z",
+   "rawPreview": "{\"platform\":\"中国政府采购网\",\"source\":\"ccgp\",\"listItem\":{\"detailFetched\":false,\"summary\":\"采购环网柜 20 面、箱式变电站 5 座，预算金额 5200000 元，报名截止时间：2026-12-20 17:00。\",\"platform\":\"中国政府采购网\",\"source\":\"ccgp\"},\"detailFetched\":false,\"summary\":\"采购环网柜 20 面、箱式变电站 5 座，预算金额 5200000 元，报名截止时间：2026-12-20 17:00。\"}",
+   "bodyPreview": "采购环网柜 20 面、箱式变电站 5 座，预算金额 5200000 元，报名截止时间：2026-12-20 17:00。"
+  },
+  {
+   "id": 4,
+   "runId": "rpa-20261215034500-b2daa7",
+   "sourceKey": "ccgp",
+   "sourceName": "中国政府采购网",
+   "level": "P0",
+   "mode": "shadow_test",
+   "channel": "rpa_scrapling",
+   "title": "某单位办公家具采购公告",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261213_1004.htm",
+   "sourcePlatform": "中国政府采购网",
+   "publishedAt": "2026-12-13",
+   "cleanStatus": "filtered",
+   "rejectKey": "offtopic",
+   "rejectLabel": "无关门类",
+   "fields": {
+    "projectName": "某单位办公家具采购公告",
+    "noticeType": "已识别",
+    "purchaser": "",
+    "region": "",
+    "budget": "",
+    "docDeadline": "",
+    "bidDeadline": "",
+    "body": "采购办公桌椅一批。",
+    "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261213_1004.htm",
+    "platform": "中国政府采购网"
+   },
+   "fieldScore": {
+    "projectName": true,
+    "noticeType": true,
+    "purchaser": false,
+    "region": false,
+    "budget": false,
+    "docDeadline": false,
+    "bidDeadline": false,
+    "body": true,
+    "url": true,
+    "platform": true
+   },
+   "fieldsMissing": [
+    "purchaser",
+    "region",
+    "budget",
+    "docDeadline",
+    "bidDeadline"
+   ],
+   "decision": "",
+   "decisionBy": "",
+   "decisionAt": "",
+   "rawPreview": "{\"platform\":\"中国政府采购网\",\"source\":\"ccgp\",\"listItem\":{\"detailFetched\":false,\"summary\":\"采购办公桌椅一批。\",\"platform\":\"中国政府采购网\",\"source\":\"ccgp\"},\"detailFetched\":false,\"summary\":\"采购办公桌椅一批。\"}",
+   "bodyPreview": "采购办公桌椅一批。"
+  },
+  {
+   "id": 3,
+   "runId": "rpa-20261215034500-b2daa7",
+   "sourceKey": "ccgp",
+   "sourceName": "中国政府采购网",
+   "level": "P0",
+   "mode": "shadow_test",
+   "channel": "rpa_scrapling",
+   "title": "某园区人防门采购及安装施工项目招标公告",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261212_1003.htm",
+   "sourcePlatform": "中国政府采购网",
+   "publishedAt": "2026-12-12",
+   "cleanStatus": "filtered",
+   "rejectKey": "construction",
+   "rejectLabel": "施工类",
+   "fields": {
+    "projectName": "某园区人防门采购及安装施工项目招标公告",
+    "noticeType": "已识别",
+    "purchaser": "",
+    "region": "",
+    "budget": "",
+    "docDeadline": "",
+    "bidDeadline": "",
+    "body": "采购防护门并包含安装施工，预算 120 万元。",
+    "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261212_1003.htm",
+    "platform": "中国政府采购网"
+   },
+   "fieldScore": {
+    "projectName": true,
+    "noticeType": true,
+    "purchaser": false,
+    "region": false,
+    "budget": false,
+    "docDeadline": false,
+    "bidDeadline": false,
+    "body": true,
+    "url": true,
+    "platform": true
+   },
+   "fieldsMissing": [
+    "purchaser",
+    "region",
+    "budget",
+    "docDeadline",
+    "bidDeadline"
+   ],
+   "decision": "",
+   "decisionBy": "",
+   "decisionAt": "",
+   "rawPreview": "{\"platform\":\"中国政府采购网\",\"source\":\"ccgp\",\"listItem\":{\"detailFetched\":false,\"summary\":\"采购防护门并包含安装施工，预算 120 万元。\",\"platform\":\"中国政府采购网\",\"source\":\"ccgp\"},\"detailFetched\":false,\"summary\":\"采购防护门并包含安装施工，预算 120 万元。\"}",
+   "bodyPreview": "采购防护门并包含安装施工，预算 120 万元。"
+  },
+  {
+   "id": 2,
+   "runId": "rpa-20261215034500-b2daa7",
+   "sourceKey": "ccgp",
+   "sourceName": "中国政府采购网",
+   "level": "P0",
+   "mode": "shadow_test",
+   "channel": "rpa_scrapling",
+   "title": "某市开关柜采购项目中标结果公告",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261211_1002.htm",
+   "sourcePlatform": "中国政府采购网",
+   "publishedAt": "2026-12-11",
+   "cleanStatus": "filtered",
+   "rejectKey": "awarded",
+   "rejectLabel": "已成交/中标结果",
+   "fields": {
+    "projectName": "某市开关柜采购项目中标结果公告",
+    "noticeType": "已识别",
+    "purchaser": "",
+    "region": "",
+    "budget": "",
+    "docDeadline": "",
+    "bidDeadline": "",
+    "body": "中标供应商已确定，本公告为中标结果公告。",
+    "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261211_1002.htm",
+    "platform": "中国政府采购网"
+   },
+   "fieldScore": {
+    "projectName": true,
+    "noticeType": true,
+    "purchaser": false,
+    "region": false,
+    "budget": false,
+    "docDeadline": false,
+    "bidDeadline": false,
+    "body": true,
+    "url": true,
+    "platform": true
+   },
+   "fieldsMissing": [
+    "purchaser",
+    "region",
+    "budget",
+    "docDeadline",
+    "bidDeadline"
+   ],
+   "decision": "",
+   "decisionBy": "",
+   "decisionAt": "",
+   "rawPreview": "{\"platform\":\"中国政府采购网\",\"source\":\"ccgp\",\"listItem\":{\"detailFetched\":false,\"summary\":\"中标供应商已确定，本公告为中标结果公告。\",\"platform\":\"中国政府采购网\",\"source\":\"ccgp\"},\"detailFetched\":false,\"summary\":\"中标供应商已确定，本公告为中标结果公告。\"}",
+   "bodyPreview": "中标供应商已确定，本公告为中标结果公告。"
+  },
+  {
+   "id": 1,
+   "runId": "rpa-20261215034500-b2daa7",
+   "sourceKey": "ccgp",
+   "sourceName": "中国政府采购网",
+   "level": "P0",
+   "mode": "shadow_test",
+   "channel": "rpa_scrapling",
+   "title": "某省35kV输电线路铁塔及附件采购项目公开招标公告",
+   "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261210_1001.htm",
+   "sourcePlatform": "中国政府采购网",
+   "publishedAt": "2026-12-10",
+   "cleanStatus": "kept",
+   "rejectKey": "",
+   "rejectLabel": "",
+   "fields": {
+    "projectName": "某省35kV输电线路铁塔及附件采购项目公开招标公告",
+    "noticeType": "已识别",
+    "purchaser": "",
+    "region": "",
+    "budget": 8600000,
+    "docDeadline": "2026-12-17",
+    "bidDeadline": "2026-12-25",
+    "body": "本项目采购角钢塔、钢管杆等铁塔材料，预算金额 860 万元。获取招标文件时间：2026年12月10日至2026年12月17日，投标截止时间：2026年12月25日 09:30。",
+    "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261210_1001.htm",
+    "platform": "中国政府采购网"
+   },
+   "fieldScore": {
+    "projectName": true,
+    "noticeType": true,
+    "purchaser": false,
+    "region": false,
+    "budget": true,
+    "docDeadline": true,
+    "bidDeadline": true,
+    "body": true,
+    "url": true,
+    "platform": true
+   },
+   "fieldsMissing": [
+    "purchaser",
+    "region"
+   ],
+   "decision": "available",
+   "decisionBy": "979392484@qq.com",
+   "decisionAt": "2026-12-15T03:49:28.049Z",
+   "rawPreview": "{\"platform\":\"中国政府采购网\",\"source\":\"ccgp\",\"listItem\":{\"detailFetched\":false,\"summary\":\"本项目采购角钢塔、钢管杆等铁塔材料，预算金额 860 万元。获取招标文件时间：2026年12月10日至2026年12月17日，投标截止时间：2026年12月25日 09:30。\",\"platform\":\"中国政府采购网\",\"source\":\"ccgp\"},\"detailFetched\":false,\"summary\":\"本项目采购角钢塔、钢管杆等铁塔材料，预算金额 860 万元。获取招标文件时间：2026年12月10日至2026年",
+   "bodyPreview": "本项目采购角钢塔、钢管杆等铁塔材料，预算金额 860 万元。获取招标文件时间：2026年12月10日至2026年12月17日，投标截止时间：2026年12月25日 09:30。"
+  }
+ ],
  "decisions": {
-  "available": 0,
+  "available": 2,
   "unusable": 0,
-  "undecided": 0
+  "undecided": 3
  },
  "alerts": [
+  {
+   "at": "2026-11-29 08:11:04",
+   "kind": "collect_failed",
+   "message": "流水线步骤失败：打标清洗（不删数据）（退出码 1）。后续步骤继续执行。",
+   "script": "daily-collect.js",
+   "step": "clean",
+   "log": "E:\\dingli-platform\\data\\logs\\daily-2026-11-29.log"
+  },
   {
    "at": "2026-11-28 08:16:25",
    "kind": "credentials",
@@ -340,12 +605,6 @@
    "at": "2026-12-15T03:51:55.585Z",
    "kind": "rpa_circuit",
    "message": "RPA来源「中国政府采购网」连续触发风控（403/429/限流），已熔断暂停",
-   "source": "ccgp"
-  },
-  {
-   "at": "2026-12-15T04:02:51.079Z",
-   "kind": "rpa_circuit",
-   "message": "RPA来源「中国政府采购网」连续触发风控（RATE_LIMITED），已熔断暂停",
    "source": "ccgp"
   }
  ]
