@@ -27,8 +27,8 @@
   "ok": true,
   "lastPublish": {
     "ok": false,
-    "at": "2026-12-15 08:14:18",
-    "localVersion": "d1459fa77e",
+    "at": "2026-12-15 16:13:53",
+    "localVersion": "4dffaa8ad9",
     "message": "发布凭据不可用：WorkBuddy 需要重新生成凭据（在客户端发一条消息即可）"
   }
 }
