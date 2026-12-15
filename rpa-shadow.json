@@ -1,0 +1,352 @@
+{
+ "generatedAt": "2026-12-15T04:02:51.670Z",
+ "version": 1,
+ "phase": "shadow_test",
+ "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
+ "switches": {
+  "apiChannelEnabled": true,
+  "rpaChannelEnabled": true,
+  "allowPrimarySwitch": false,
+  "rpaSwitch": {
+   "state": "shadow_test",
+   "confirmedBy": "",
+   "confirmedAt": ""
+  }
+ },
+ "metrics": {
+  "requests": 3,
+  "success": 0,
+  "failed": 0,
+  "captchaCount": 0,
+  "loginCount": 0,
+  "fetched": 0,
+  "kept": 0,
+  "filtered": 0,
+  "dupSkipped": 0,
+  "sources": 7,
+  "enabledSources": 1,
+  "lastRunAt": "2026-12-15T04:02:51.082Z"
+ },
+ "sources": [
+  {
+   "key": "ggzy",
+   "name": "全国公共资源交易平台",
+   "level": "P0",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": false,
+   "fetcher": "stealth",
+   "needLogin": false,
+   "loginType": "none",
+   "frequency": "每日 1 次（错峰 10:45）",
+   "schedule": "45 2 * * *",
+   "adapter": "generic_html",
+   "circuit": {
+    "state": "closed",
+    "until": "",
+    "lastError": "",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": null,
+   "lastRunAt": "",
+   "notes": "首页可访问（60KB HTML），列表栏目与选择器待逐站验证后开启；模板选择器需在 selector 里填好再 enabled:true。"
+  },
+  {
+   "key": "ccgp",
+   "name": "中国政府采购网",
+   "level": "P0",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": true,
+   "fetcher": "http",
+   "needLogin": false,
+   "loginType": "none",
+   "frequency": "每日 1 次（错峰 10:45）",
+   "schedule": "45 2 * * *",
+   "adapter": "ccgp",
+   "circuit": {
+    "state": "open",
+    "until": "2026-12-15T04:32:51.079Z",
+    "lastError": "RATE_LIMITED",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": {
+    "runId": "rpa-20261215035846-205e19",
+    "startedAt": "2026-12-15T03:58:46.219Z",
+    "finishedAt": "2026-12-15T04:02:51.082Z",
+    "state": "stopped",
+    "requests": 3,
+    "success": 0,
+    "failed": 0,
+    "captchaCount": 0,
+    "loginCount": 0,
+    "fetched": 0,
+    "kept": 0,
+    "filtered": 0,
+    "dupSkipped": 0,
+    "stopReason": "CIRCUIT_OPEN：连续风控失败，暂停该源",
+    "error": ""
+   },
+   "lastRunAt": "2026-12-15T04:02:51.082Z",
+   "notes": "2026-12-15 实测：首请求正常返回 22 条；连续快速请求会被返回「您的访问过于频繁」（200 短页）→ 必须限速 + 熔断 + 退避；详情页在 www.ccgp.gov.cn 域名。"
+  },
+  {
+   "key": "zycg",
+   "name": "中央政府采购网",
+   "level": "P0",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": false,
+   "fetcher": "stealth",
+   "needLogin": false,
+   "loginType": "none",
+   "frequency": "每日 1 次（错峰 10:45）",
+   "schedule": "45 2 * * *",
+   "adapter": "generic_html",
+   "circuit": {
+    "state": "closed",
+    "until": "",
+    "lastError": "",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": null,
+   "lastRunAt": "",
+   "notes": "待验证；开启前先填好列表选择器。"
+  },
+  {
+   "key": "sgcc",
+   "name": "国家电网新一代电子商务平台",
+   "level": "P1",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": false,
+   "fetcher": "browser",
+   "needLogin": true,
+   "loginType": "account",
+   "frequency": "每日 1 次（错峰 10:45）",
+   "schedule": "45 2 * * *",
+   "adapter": "generic_html",
+   "circuit": {
+    "state": "closed",
+    "until": "",
+    "lastError": "",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": null,
+   "lastRunAt": "",
+   "notes": "首页是 JS 应用（8.8KB）；需要 browser/stealth fetcher + storageState 登录态（data/rpa/sessions/sgcc.json）。"
+  },
+  {
+   "key": "ceic",
+   "name": "国家能源集团采购平台",
+   "level": "P1",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": false,
+   "fetcher": "stealth",
+   "needLogin": false,
+   "loginType": "none",
+   "frequency": "每日 1 次（错峰 10:45）",
+   "schedule": "45 2 * * *",
+   "adapter": "generic_html",
+   "circuit": {
+    "state": "closed",
+    "until": "",
+    "lastError": "",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": null,
+   "lastRunAt": "",
+   "notes": "首页可访问（90KB）；公开招标公告入口与选择器待验证。"
+  },
+  {
+   "key": "ceec",
+   "name": "中国能建电子采购平台",
+   "level": "P1",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": false,
+   "fetcher": "stealth",
+   "needLogin": true,
+   "loginType": "account",
+   "frequency": "每日 1 次（错峰 10:45）",
+   "schedule": "45 2 * * *",
+   "adapter": "generic_html",
+   "circuit": {
+    "state": "closed",
+    "until": "",
+    "lastError": "",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": null,
+   "lastRunAt": "",
+   "notes": "首页可访问（70KB）；公开采购公告栏目与登录要求待验证。需要环境变量 RPA_CEEC_USER / RPA_CEEC_PASS，缺失时标记 NEED_CREDENTIALS 并告警，不重试。"
+  },
+  {
+   "key": "local_ggzy_sample",
+   "name": "地方公共资源交易中心（P2 低频参考源示例）",
+   "level": "P2",
+   "channel": "rpa_scrapling",
+   "mode": "shadow_test",
+   "enabled": false,
+   "fetcher": "http",
+   "needLogin": false,
+   "loginType": "none",
+   "frequency": "每周 2 次（错峰）",
+   "schedule": "45 2 * * 1,4",
+   "adapter": "generic_html",
+   "circuit": {
+    "state": "closed",
+    "until": "",
+    "lastError": "",
+    "failStreak": 0,
+    "cooldownMs": 1800000
+   },
+   "lastRun": null,
+   "lastRunAt": "",
+   "notes": "P2 模板：按实际站点填 listUrl + selectors 后打开。"
+  }
+ ],
+ "samples": [],
+ "decisions": {
+  "available": 0,
+  "unusable": 0,
+  "undecided": 0
+ },
+ "alerts": [
+  {
+   "at": "2026-11-28 08:16:25",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-28 08:11:25",
+   "kind": "collect_failed",
+   "message": "流水线步骤失败：打标清洗（不删数据）（退出码 1）。后续步骤继续执行。",
+   "script": "daily-collect.js",
+   "step": "clean",
+   "log": "E:\\dingli-platform\\data\\logs\\daily-2026-11-28.log"
+  },
+  {
+   "at": "2026-11-27 08:15:29",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-27 08:11:30",
+   "kind": "collect_failed",
+   "message": "流水线步骤失败：打标清洗（不删数据）（退出码 1）。后续步骤继续执行。",
+   "script": "daily-collect.js",
+   "step": "clean",
+   "log": "E:\\dingli-platform\\data\\logs\\daily-2026-11-27.log"
+  },
+  {
+   "at": "2026-11-26 08:16:12",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-26 08:10:48",
+   "kind": "collect_failed",
+   "message": "流水线步骤失败：打标清洗（不删数据）（退出码 1）。后续步骤继续执行。",
+   "script": "daily-collect.js",
+   "step": "clean",
+   "log": "E:\\dingli-platform\\data\\logs\\daily-2026-11-26.log"
+  },
+  {
+   "at": "2026-11-25 08:19:32",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-24 11:41:04",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-24 08:37:33",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-24 08:12:35",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-23 08:10:51",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-22 08:11:04",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-21 08:15:30",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-20 11:52:17",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-11-20 11:13:58",
+   "kind": "credentials",
+   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
+   "script": "deploy-cloud.js"
+  },
+  {
+   "at": "2026-12-15T03:35:58.329Z",
+   "kind": "rpa_circuit",
+   "message": "RPA来源「中国政府采购网」触发验证码：http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A15&end_time=2026%3A12%3A15&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName=",
+   "source": "ccgp",
+   "url": "http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A15&end_time=2026%3A12%3A15&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName="
+  },
+  {
+   "at": "2026-12-15T03:40:27.534Z",
+   "kind": "rpa_circuit",
+   "message": "RPA来源「中国政府采购网」触发验证码：http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A15&end_time=2026%3A12%3A15&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName=",
+   "source": "ccgp",
+   "url": "http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A15&end_time=2026%3A12%3A15&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName="
+  },
+  {
+   "at": "2026-12-15T03:51:49.615Z",
+   "kind": "rpa_circuit",
+   "message": "RPA来源「中国政府采购网」连续触发风控（403/429/限流），已熔断暂停",
+   "source": "ccgp"
+  },
+  {
+   "at": "2026-12-15T03:51:55.585Z",
+   "kind": "rpa_circuit",
+   "message": "RPA来源「中国政府采购网」连续触发风控（403/429/限流），已熔断暂停",
+   "source": "ccgp"
+  },
+  {
+   "at": "2026-12-15T04:02:51.079Z",
+   "kind": "rpa_circuit",
+   "message": "RPA来源「中国政府采购网」连续触发风控（RATE_LIMITED），已熔断暂停",
+   "source": "ccgp"
+  }
+ ]
+}
