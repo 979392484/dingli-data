@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:44:50.188Z",
+ "generatedAt": "2026-12-16T03:59:02.895Z",
  "version": 2,
  "phase": "shadow_test",
  "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
@@ -42,16 +42,16 @@
   "failed": 0,
   "captchaCount": 0,
   "loginCount": 0,
-  "fetched": 5,
-  "kept": 2,
-  "filtered": 3,
+  "fetched": 0,
+  "kept": 0,
+  "filtered": 0,
   "dupSkipped": 0,
   "sources": 11,
   "enabledSources": 4,
-  "lastRunAt": "2026-12-15T03:45:00.170Z",
-  "budgetUsedToday": 20,
+  "lastRunAt": "2026-12-16T03:59:02.749Z",
+  "budgetUsedToday": 1,
   "budgetTotalToday": 18,
-  "budgetDate": "2026-12-15"
+  "budgetDate": "2026-12-16"
  },
  "sources": [
   {
@@ -110,14 +110,14 @@
     "cooldownMs": 3600000
    },
    "explain": {
-    "summary": "今日请求预算已用完（14/6 次），明天自动恢复。",
+    "summary": "正常：每 240 分钟最多跑 1 次，每次最多 1 个关键词 × 1 页；上次 2026-12-15 16:37。",
     "reason": "",
     "lastHits": [],
     "cooldownUntil": "",
-    "nextRunAt": "2026-12-15T12:37:23.452Z",
+    "nextRunAt": "",
     "intervalMinutes": 240,
     "dailyBudget": 6,
-    "usedToday": 14,
+    "usedToday": 0,
     "requestsPerRun": 1
    },
    "lastRun": null,
@@ -139,47 +139,47 @@
    "adapter": "ccgp",
    "circuit": {
     "state": "open",
-    "until": "2026-12-15T04:10:27.534Z",
+    "until": "2026-12-16T04:59:02.745Z",
     "lastError": "RATE_LIMITED",
     "failStreak": 1,
     "cooldownMs": 3600000
    },
    "explain": {
-    "summary": "熔断中：RATE_LIMITED；冷却至 2026-12-15 12:10，冷却结束会自动放一次试探请求。",
+    "summary": "熔断中：RATE_LIMITED；冷却至 2026-12-16 12:59，冷却结束会自动放一次试探请求。",
     "reason": "RATE_LIMITED",
     "lastHits": [
      {
-      "word": "验证码",
-      "ctx": "margin-left:205px;margin-top:8px;\">请输入左侧验证码 </div>",
-      "at": "2026-12-15T08:01:53.066Z",
-      "url": "http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A15&end_time=2026%3A12%3A15&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName="
+      "word": "访问过于频繁",
+      "ctx": "频繁访问!中国政府采购网 您的访问过于频繁,请稍后再试。 事件ID: e62b04a0361797393542e03870",
+      "at": "2026-12-16T03:59:02.745Z",
+      "url": "http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A16&end_time=2026%3A12%3A16&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName="
      }
     ],
-    "cooldownUntil": "2026-12-15T04:10:27.534Z",
-    "nextRunAt": "2026-12-15T11:26:36.590Z",
+    "cooldownUntil": "2026-12-16T04:59:02.745Z",
+    "nextRunAt": "2026-12-16T06:59:02.749Z",
     "intervalMinutes": 180,
     "dailyBudget": 6,
-    "usedToday": 2,
+    "usedToday": 1,
     "requestsPerRun": 1
    },
    "lastRun": {
-    "runId": "rpa-20261215034500-b2daa7",
-    "startedAt": "2026-12-15T03:45:00.051Z",
-    "finishedAt": "2026-12-15T03:45:00.170Z",
-    "state": "ok",
+    "runId": "rpa-20261216035901-17c26f",
+    "startedAt": "2026-12-16T03:59:01.811Z",
+    "finishedAt": "2026-12-16T03:59:02.749Z",
+    "state": "stopped",
     "requests": 1,
     "success": 0,
     "failed": 0,
     "captchaCount": 0,
     "loginCount": 0,
-    "fetched": 5,
-    "kept": 2,
-    "filtered": 3,
+    "fetched": 0,
+    "kept": 0,
+    "filtered": 0,
     "dupSkipped": 0,
-    "stopReason": "",
+    "stopReason": "CIRCUIT_OPEN：连续风控失败，暂停该源",
     "error": ""
    },
-   "lastRunAt": "2026-12-15T08:26:36.590Z",
+   "lastRunAt": "2026-12-16T03:59:02.749Z",
    "notes": "2026-12-15 实测：首请求正常返回 22 条；连续快速请求会被返回「您的访问过于频繁」（200 短页）→ 必须限速 + 熔断 + 退避；详情页在 www.ccgp.gov.cn 域名。持续低频口径：每 3 小时只发 1 次列表页请求（1 个关键词 × 1 页），9:00–10:30 不跑，每日最多 6 次。"
   },
   {
@@ -325,10 +325,10 @@
      }
     ],
     "cooldownUntil": "",
-    "nextRunAt": "2026-12-15T14:26:50.903Z",
+    "nextRunAt": "",
     "intervalMinutes": 360,
     "dailyBudget": 6,
-    "usedToday": 3,
+    "usedToday": 0,
     "requestsPerRun": 2
    },
    "lastRun": null,
@@ -395,10 +395,10 @@
     "reason": "",
     "lastHits": [],
     "cooldownUntil": "",
-    "nextRunAt": "2026-12-15T14:39:13.322Z",
+    "nextRunAt": "",
     "intervalMinutes": 360,
     "dailyBudget": 6,
-    "usedToday": 1,
+    "usedToday": 0,
     "requestsPerRun": 1
    },
    "lastRun": null,
@@ -477,6 +477,54 @@
   }
  ],
  "runs": [
+  {
+   "runId": "rpa-20261216035901-17c26f",
+   "sourceKey": "ccgp",
+   "sourceName": "中国政府采购网",
+   "startedAt": "2026-12-16T03:59:01.811Z",
+   "finishedAt": "2026-12-16T03:59:02.749Z",
+   "state": "stopped",
+   "requests": 1,
+   "success": 0,
+   "failed": 0,
+   "captchaCount": 0,
+   "rateLimited": 1,
+   "fetched": 0,
+   "kept": 0,
+   "filtered": 0,
+   "dupSkipped": 0,
+   "stopReason": "CIRCUIT_OPEN：连续风控失败，暂停该源",
+   "error": "",
+   "circuit": {
+    "state": "open",
+    "until": "2026-12-16T04:59:02.745Z",
+    "failStreak": 0,
+    "lastError": "RATE_LIMITED",
+    "cooldownMs": 3600000,
+    "strikes": 1,
+    "nextCooldownMs": 7200000
+   },
+   "requests_log": [
+    {
+     "at": "2026-12-16T03:59:02.745Z",
+     "url": "http://search.ccgp.gov.cn/bxsearch?searchtype=1&page_index=1&bidSort=0&buyerName=&projectId=&pinMu=0&bidType=0&dbselect=bidx&kw=%E9%93%81%E5%A1%94&start_time=2026%3A11%3A16&end_time=2026%3A12%3A16&timeType=6&displayZone=&zoneId=&pppStatus=0&agentName=",
+     "status": 200,
+     "latencyMs": 931,
+     "attempt": 0,
+     "ok": false,
+     "reason": "RATE_LIMITED",
+     "hits": [
+      {
+       "word": "访问过于频繁",
+       "ctx": "频繁访问!中国政府采购网 您的访问过于频繁,请稍后再试。 事件ID: e62b04a0361797393542e03870"
+      }
+     ],
+     "title": "频繁访问!中国政府采购网",
+     "snippet": "频繁访问!中国政府采购网 您的访问过于频繁,请稍后再试。 事件ID: e62b04a0361797393542e03870de 您的IP地址: 52.240.168.203 访问时间: 返回网站首页 主办单位:中华人民共和国财政部国库司 网站标识码: bm14000002 | 京 ICP 备 19054529 号 -1"
+    }
+   ],
+   "samples": []
+  },
   {
    "runId": "rpa-20261215083912-84791a",
    "sourceKey": "chinatower",
@@ -2829,12 +2877,6 @@
  },
  "alerts": [
   {
-   "at": "2026-11-27 08:15:29",
-   "kind": "credentials",
-   "message": "发布凭据不可用：本次没有上线（数据已打包到本地）。处理：在 WorkBuddy 客户端发一条消息，再点一次发布即可补上。",
-   "script": "deploy-cloud.js"
-  },
-  {
    "at": "2026-11-27 08:11:30",
    "kind": "collect_failed",
    "message": "流水线步骤失败：打标清洗（不删数据）（退出码 1）。后续步骤继续执行。",
@@ -2955,6 +2997,12 @@
    "kind": "rpa_failed",
    "message": "RPA来源「中国南方电网供应链统一服务平台」请求失败：FAILED：This operation was aborted",
    "source": "csg"
+  },
+  {
+   "at": "2026-12-16T03:59:02.745Z",
+   "kind": "rpa_circuit",
+   "message": "RPA来源「中国政府采购网」连续触发风控（RATE_LIMITED），已熔断暂停",
+   "source": "ccgp"
   }
  ]
 }
