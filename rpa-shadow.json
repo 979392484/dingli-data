@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:57:55.857Z",
+ "generatedAt": "2026-12-19T03:32:41.459Z",
  "version": 2,
  "phase": "shadow_test",
  "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
@@ -37,19 +37,19 @@
   "cooldown": "指数冷却：连续风控 → 熔断 → 冷却 1 小时起、每多触发一轮翻倍、封顶 24 小时；冷却结束先放 1 次试探请求，成功即恢复。"
  },
  "metrics": {
-  "requests": 1,
-  "success": 0,
+  "requests": 3,
+  "success": 2,
   "failed": 0,
   "captchaCount": 0,
   "loginCount": 0,
-  "fetched": 0,
-  "kept": 0,
-  "filtered": 0,
+  "fetched": 5,
+  "kept": 2,
+  "filtered": 3,
   "dupSkipped": 0,
   "sources": 11,
   "enabledSources": 4,
-  "lastRunAt": "2026-12-18T23:57:55.669Z",
-  "budgetUsedToday": 8,
+  "lastRunAt": "2026-12-19T03:32:41.288Z",
+  "budgetUsedToday": 10,
   "budgetTotalToday": 18,
   "budgetDate": "2026-12-19"
  },
@@ -163,20 +163,20 @@
     "requestsPerRun": 1
    },
    "lastRun": {
-    "runId": "rpa-20261218235753-16bab8",
-    "startedAt": "2026-12-18T23:57:53.832Z",
-    "finishedAt": "2026-12-18T23:57:55.669Z",
-    "state": "stopped",
+    "runId": "rpa-20261215034500-b2daa7",
+    "startedAt": "2026-12-15T03:45:00.051Z",
+    "finishedAt": "2026-12-15T03:45:00.170Z",
+    "state": "ok",
     "requests": 1,
     "success": 0,
     "failed": 0,
     "captchaCount": 0,
     "loginCount": 0,
-    "fetched": 0,
-    "kept": 0,
-    "filtered": 0,
+    "fetched": 5,
+    "kept": 2,
+    "filtered": 3,
     "dupSkipped": 0,
-    "stopReason": "CIRCUIT_OPEN：连续风控失败，暂停该源",
+    "stopReason": "",
     "error": ""
    },
    "lastRunAt": "2026-12-18T23:57:55.669Z",
@@ -308,31 +308,47 @@
     "cooldownMs": 3600000
    },
    "explain": {
-    "summary": "正常：每 360 分钟最多跑 1 次，每次最多 1 个关键词 × 2 页；上次 2026-12-18 18:07。",
+    "summary": "正常：每 360 分钟最多跑 1 次，每次最多 1 个关键词 × 2 页；上次 2026-12-19 11:32。",
     "reason": "",
     "lastHits": [
      {
       "word": "HTTP_405",
-      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfd17975884755481606e636a\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-wmSxvxpYxBOO/CUtIDmttZS8VtT4rME6kiZP24CrQqZSw4G7Pb2MVXhDibFeHCZPhqnY0Rumr69nkeI",
-      "at": "2026-12-18T10:07:55.711Z",
+      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfc17976511578922829e4e9f\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-cIKWWfyyqjfMu0MJX4cRedmEsQLGC7BWpOMLAEX2JYyTcNwLKsFoII8ZhB7L37HgBKGKG6Hz81DGm/U",
+      "at": "2026-12-19T03:32:38.040Z",
       "url": "https://www.chinabidding.cn/zbxx/zbgg/1.html"
      },
      {
       "word": "HTTP_405",
-      "ctx": "页面标题：405；405 {\"traceid\":\"7b3975a317975884788154633ecd77\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-+h1tYMlDAxpgg1GqVrLqFtoByOe7IbIR9rd5RgVTN7TIYisTN3nLQzfe2Qt4LZoGoAlR/uJtWfjLYzj",
-      "at": "2026-12-18T10:07:58.977Z",
+      "ctx": "页面标题：405；405 {\"traceid\":\"2760777517976511611435267e1a46\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-A4iMa5vS6R2W5tF5cJzmZeavhMpC51cG2rjASLT+b8AmnYtKNQ6ZeMYcmc60ZKnGoDZtxRXZZRRSiEc",
+      "at": "2026-12-19T03:32:41.288Z",
       "url": "https://www.chinabidding.cn/zbxx/zbgg/2.html"
      }
     ],
     "cooldownUntil": "",
-    "nextRunAt": "",
+    "nextRunAt": "2026-12-19T09:32:41.288Z",
     "intervalMinutes": 360,
     "dailyBudget": 6,
-    "usedToday": 0,
+    "usedToday": 2,
     "requestsPerRun": 2
    },
-   "lastRun": null,
-   "lastRunAt": "2026-12-18T10:07:58.977Z",
+   "lastRun": {
+    "runId": "rpa-20261219033236-d4cc14",
+    "startedAt": "2026-12-19T03:32:36.026Z",
+    "finishedAt": "2026-12-19T03:32:41.288Z",
+    "state": "ok",
+    "requests": 2,
+    "success": 2,
+    "failed": 0,
+    "captchaCount": 0,
+    "loginCount": 0,
+    "fetched": 0,
+    "kept": 0,
+    "filtered": 0,
+    "dupSkipped": 0,
+    "stopReason": "",
+    "error": ""
+   },
+   "lastRunAt": "2026-12-19T03:32:41.288Z",
    "notes": "2026-12-15 实测可用，**现有 generic_html 适配器不改代码即可解析**（item=tr.yj_nei、title/link=td.td_1 a、date 留空）。robots 允许、无需登录验证码、静态 HTML 表格。局限：列表是“招标公告”综合流水（16 条/页，当天约 48 条），无关键词搜索，与电力/铁塔/物资相关的条目占比低（当天 48 条里约 2~6 条：浙能嘉电变送器、华能杨柳青热电、大余县永久用电工程设计、国网新疆电力物资框架中标结果等——后者为中标结果会被清洗剔除）；标题截断约 30 字。适合作为“低成本、不封 IP、验证整条采集落库链路”的第一条源；总请求 8 次（robots、404 探测 2 次、/zbxx/、列表页 1/2/1.html、搜索页各 1 次）。"
   },
   {
@@ -395,7 +411,7 @@
     "reason": "",
     "lastHits": [],
     "cooldownUntil": "",
-    "nextRunAt": "2026-12-19T02:51:58.014Z",
+    "nextRunAt": "",
     "intervalMinutes": 360,
     "dailyBudget": 6,
     "usedToday": 1,
@@ -478,9 +494,64 @@
  ],
  "runs": [
   {
+   "runId": "rpa-20261219033236-d4cc14",
+   "sourceKey": "chinabidding",
+   "sourceName": "中国采购与招标网（招标公告列表）",
+   "startedAt": "2026-12-19T03:32:36.026Z",
+   "finishedAt": "2026-12-19T03:32:41.288Z",
+   "state": "ok",
+   "requests": 2,
+   "success": 2,
+   "failed": 0,
+   "captchaCount": 0,
+   "rateLimited": 0,
+   "fetched": 0,
+   "kept": 0,
+   "filtered": 0,
+   "dupSkipped": 0,
+   "stopReason": "",
+   "error": "",
+   "circuit": {
+    "state": "closed",
+    "until": null,
+    "failStreak": 0,
+    "lastError": "",
+    "cooldownMs": 3600000,
+    "strikes": 0,
+    "nextCooldownMs": 3600000
+   },
+   "requests_log": [
+    {
+     "at": "2026-12-19T03:32:38.040Z",
+     "url": "https://www.chinabidding.cn/zbxx/zbgg/1.html",
+     "status": 405,
+     "latencyMs": 2011,
+     "attempt": 0,
+     "ok": true,
+     "reason": "HTTP_405",
+     "hits": [],
+     "title": "405",
+     "snippet": "405 {\"traceid\":\"276aedfc17976511578922829e4e9f\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-cIKWWfyyqjfMu0MJX4cRedmEsQLGC7BWpOMLAEX2JYyTcNwLKsFoII8ZhB7L37HgBKGKG6Hz81DGm/U"
+    },
+    {
+     "at": "2026-12-19T03:32:41.288Z",
+     "url": "https://www.chinabidding.cn/zbxx/zbgg/2.html",
+     "status": 405,
+     "latencyMs": 243,
+     "attempt": 0,
+     "ok": true,
+     "reason": "HTTP_405",
+     "hits": [],
+     "title": "405",
+     "snippet": "405 {\"traceid\":\"2760777517976511611435267e1a46\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-A4iMa5vS6R2W5tF5cJzmZeavhMpC51cG2rjASLT+b8AmnYtKNQ6ZeMYcmc60ZKnGoDZtxRXZZRRSiEc"
+    }
+   ],
+   "samples": []
+  },
+  {
    "runId": "rpa-20261218235753-16bab8",
    "sourceKey": "ccgp",
-   "sourceName": "中国政府采购网",
+   "sourceName": "ccgp",
    "startedAt": "2026-12-18T23:57:53.832Z",
    "finishedAt": "2026-12-18T23:57:55.669Z",
    "state": "stopped",
@@ -500,8 +571,8 @@
     "until": "2026-12-19T07:57:55.667Z",
     "failStreak": 0,
     "lastError": "RATE_LIMITED",
-    "cooldownMs": 28800000,
     "strikes": 4,
+    "cooldownMs": 28800000,
     "nextCooldownMs": 57600000
    },
    "requests_log": [
