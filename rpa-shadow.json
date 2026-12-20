@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:37:16.317Z",
+ "generatedAt": "2026-12-20T01:30:02.984Z",
  "version": 2,
  "phase": "shadow_test",
  "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
@@ -37,8 +37,8 @@
   "cooldown": "指数冷却：连续风控 → 熔断 → 冷却 1 小时起、每多触发一轮翻倍、封顶 24 小时；冷却结束先放 1 次试探请求，成功即恢复。"
  },
  "metrics": {
-  "requests": 3,
-  "success": 2,
+  "requests": 1,
+  "success": 0,
   "failed": 0,
   "captchaCount": 0,
   "loginCount": 0,
@@ -48,7 +48,7 @@
   "dupSkipped": 0,
   "sources": 11,
   "enabledSources": 4,
-  "lastRunAt": "2026-12-19T22:37:15.924Z",
+  "lastRunAt": "2026-12-15T03:45:00.170Z",
   "budgetUsedToday": 8,
   "budgetTotalToday": 18,
   "budgetDate": "2026-12-20"
@@ -114,7 +114,7 @@
     "reason": "",
     "lastHits": [],
     "cooldownUntil": "",
-    "nextRunAt": "2026-12-19T23:23:46.470Z",
+    "nextRunAt": "",
     "intervalMinutes": 240,
     "dailyBudget": 6,
     "usedToday": 6,
@@ -331,23 +331,7 @@
     "usedToday": 2,
     "requestsPerRun": 2
    },
-   "lastRun": {
-    "runId": "rpa-20261219223710-df151b",
-    "startedAt": "2026-12-19T22:37:10.744Z",
-    "finishedAt": "2026-12-19T22:37:15.924Z",
-    "state": "ok",
-    "requests": 2,
-    "success": 2,
-    "failed": 0,
-    "captchaCount": 0,
-    "loginCount": 0,
-    "fetched": 0,
-    "kept": 0,
-    "filtered": 0,
-    "dupSkipped": 0,
-    "stopReason": "",
-    "error": ""
-   },
+   "lastRun": null,
    "lastRunAt": "2026-12-19T22:37:15.924Z",
    "notes": "2026-12-15 实测可用，**现有 generic_html 适配器不改代码即可解析**（item=tr.yj_nei、title/link=td.td_1 a、date 留空）。robots 允许、无需登录验证码、静态 HTML 表格。局限：列表是“招标公告”综合流水（16 条/页，当天约 48 条），无关键词搜索，与电力/铁塔/物资相关的条目占比低（当天 48 条里约 2~6 条：浙能嘉电变送器、华能杨柳青热电、大余县永久用电工程设计、国网新疆电力物资框架中标结果等——后者为中标结果会被清洗剔除）；标题截断约 30 字。适合作为“低成本、不封 IP、验证整条采集落库链路”的第一条源；总请求 8 次（robots、404 探测 2 次、/zbxx/、列表页 1/2/1.html、搜索页各 1 次）。"
   },
@@ -496,7 +480,7 @@
   {
    "runId": "rpa-20261219223710-df151b",
    "sourceKey": "chinabidding",
-   "sourceName": "中国采购与招标网（招标公告列表）",
+   "sourceName": "chinabidding",
    "startedAt": "2026-12-19T22:37:10.744Z",
    "finishedAt": "2026-12-19T22:37:15.924Z",
    "state": "ok",
@@ -516,8 +500,8 @@
     "until": null,
     "failStreak": 0,
     "lastError": "",
-    "cooldownMs": 3600000,
     "strikes": 0,
+    "cooldownMs": 3600000,
     "nextCooldownMs": 3600000
    },
    "requests_log": [
