@@ -1,46 +1,46 @@
 {
   "summary": {
-    "generatedAt": "2026-12-21T05:44:17.361Z",
-    "total": 1013,
-    "rawTotal": 6247,
-    "withUrl": 1013,
+    "generatedAt": "2026-12-22T07:00:30.116Z",
+    "total": 993,
+    "rawTotal": 6246,
+    "withUrl": 993,
     "blockedCount": 1,
     "govCount": 8,
-    "otherCount": 1004,
+    "otherCount": 984,
     "note": "被标红的域名是聚合站付费墙，打开也看不到正文，这是时间/金额字段补不全的根本原因"
   },
   "completeness": {
-    "total": 1013,
-    "bidDeadline": 1013,
-    "bidStart": 235,
-    "docDeadline": 119,
-    "budget": 24,
-    "body": 1007,
-    "region": 1010,
-    "sourceUrl": 1013
+    "total": 993,
+    "bidDeadline": 993,
+    "bidStart": 233,
+    "docDeadline": 117,
+    "budget": 23,
+    "body": 987,
+    "region": 990,
+    "sourceUrl": 993
   },
   "hosts": [
     {
       "host": "eproport.crecgec.com",
-      "count": 287,
+      "count": 281,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "ec.sinopec.com",
-      "count": 96,
+      "count": 89,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "www.crccep.cn",
-      "count": 87,
+      "count": 84,
       "blocked": false,
       "hasUrl": true
     },
     {
       "host": "bid.zyepp.com",
-      "count": 49,
+      "count": 48,
       "blocked": false,
       "hasUrl": true
     },
@@ -225,12 +225,6 @@
       "hasUrl": true
     },
     {
-      "host": "bid.xkjt.net",
-      "count": 4,
-      "blocked": false,
-      "hasUrl": true
-    },
-    {
       "host": "gaineasy.cn",
       "count": 4,
       "blocked": false,
@@ -267,13 +261,13 @@
       "hasUrl": true
     },
     {
-      "host": "quotation.daqihui.com",
+      "host": "ebd.mychery.com",
       "count": 3,
       "blocked": false,
       "hasUrl": true
     },
     {
-      "host": "ebd.mychery.com",
+      "host": "bid.xkjt.net",
       "count": 3,
       "blocked": false,
       "hasUrl": true
@@ -592,6 +586,12 @@
     },
     {
       "host": "csbidding.csair.cn",
+      "count": 1,
+      "blocked": false,
+      "hasUrl": true
+    },
+    {
+      "host": "quotation.daqihui.com",
       "count": 1,
       "blocked": false,
       "hasUrl": true
