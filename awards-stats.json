@@ -1,0 +1,1051 @@
+{
+  "generatedAt": "2026-12-23 12:03:51",
+  "db": "data/app.db · tenders",
+  "totalInDb": 6825,
+  "selection": {
+    "rejectReasonAward": 549,
+    "extraByTitleKeyword": 0,
+    "extraByTextKeywordOnlyIgnored": 1469,
+    "negativeTitleExcluded": 67,
+    "nonTargetExcluded": 355,
+    "kept": 127
+  },
+  "counts": {
+    "rows": 127,
+    "peerRows": 80,
+    "nonPeerRows": 47,
+    "selfWonRows": 1,
+    "candidateRows": 16,
+    "withWinner": 86,
+    "winnerCoverage": 67.72,
+    "withAmount": 33,
+    "amountCoverage": 25.98,
+    "withDate": 124,
+    "withSourceUrl": 91
+  },
+  "categoryDistribution": {
+    "switchgear": {
+      "label": "开关柜/环网柜/箱变",
+      "count": 70
+    },
+    "blast_door": {
+      "label": "人防门/人防设备",
+      "count": 28
+    },
+    "tower_steel": {
+      "label": "角钢塔/输电铁塔",
+      "count": 17
+    },
+    "steel_struct": {
+      "label": "钢结构/网架",
+      "count": 5
+    },
+    "tower_comm": {
+      "label": "通信铁塔",
+      "count": 3
+    },
+    "cement_pole": {
+      "label": "水泥杆/混凝土电杆",
+      "count": 2
+    },
+    "rail_contact": {
+      "label": "接触网支柱",
+      "count": 2
+    }
+  },
+  "topWinners": [
+    {
+      "name": "河南森源电气股份有限公司",
+      "count": 5,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "森源电气"
+    },
+    {
+      "name": "淮南赛力威机电设备有限责任公司",
+      "count": 5,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "赛力威"
+    },
+    {
+      "name": "四川电器集团股份有限公司",
+      "count": 4,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "四川电器集团"
+    },
+    {
+      "name": "安徽宏源铁塔有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "宜昌永光电气有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "永光电气"
+    },
+    {
+      "name": "山东厚俞实业有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "厚俞实业"
+    },
+    {
+      "name": "广东百通人防工程防护设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "江苏惠泽电气有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "惠泽电气"
+    },
+    {
+      "name": "河北拓普电气股份有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "拓普电气"
+    },
+    {
+      "name": "胜利油田恒源电气有限责任公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "恒源电气"
+    },
+    {
+      "name": "上海中发继电器有限公司",
+      "count": 1,
+      "peer": false,
+      "group": null,
+      "hit": null
+    },
+    {
+      "name": "上海菁颖民防工程设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "上海菁颖"
+    },
+    {
+      "name": "上海蓝箭电控设备成套有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "蓝箭电控"
+    },
+    {
+      "name": "东营市国泰电力科技有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "国泰电力科技"
+    },
+    {
+      "name": "保定市华光泰电气设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "华光泰"
+    },
+    {
+      "name": "内蒙古通德机电设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "内蒙古通德"
+    },
+    {
+      "name": "厦门华电开关有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "厦门华电开关"
+    },
+    {
+      "name": "吉徽电气集团有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "吉徽电气"
+    },
+    {
+      "name": "唐山强润电杆有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "cement_pole",
+      "hit": "电杆"
+    },
+    {
+      "name": "四川川瑞电气有限公司",
+      "count": 1,
+      "peer": false,
+      "group": null,
+      "hit": null
+    },
+    {
+      "name": "四川盛鑫源电器设备制造有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "盛鑫源电器"
+    },
+    {
+      "name": "宁夏悦成电气科技有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "悦成电气"
+    },
+    {
+      "name": "宁夏永信电力工程有限公司",
+      "count": 1,
+      "peer": false,
+      "group": null,
+      "hit": null
+    },
+    {
+      "name": "宁波甬金防护设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "防护设备"
+    },
+    {
+      "name": "安徽泰格电气科技股份有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "泰格电气"
+    }
+  ],
+  "topWinnersInWinnerLists": [
+    {
+      "name": "河南森源电气股份有限公司",
+      "count": 5,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "森源电气"
+    },
+    {
+      "name": "淮南赛力威机电设备有限责任公司",
+      "count": 5,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "赛力威"
+    },
+    {
+      "name": "四川电器集团股份有限公司",
+      "count": 4,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "四川电器集团"
+    },
+    {
+      "name": "浙江盛达铁塔有限公司",
+      "count": 3,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "青岛汇金通电力设备股份有限公司",
+      "count": 3,
+      "peer": true,
+      "group": "tower",
+      "hit": "青岛汇金通"
+    },
+    {
+      "name": "安徽宏源铁塔有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "宜昌永光电气有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "永光电气"
+    },
+    {
+      "name": "山东厚俞实业有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "厚俞实业"
+    },
+    {
+      "name": "广东中南人防工程有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广东特赛人防设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广东百通人防工程防护设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广东金盾人防工程设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广州市巨安人防工程有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "江苏惠泽电气有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "惠泽电气"
+    },
+    {
+      "name": "河北拓普电气股份有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "拓普电气"
+    },
+    {
+      "name": "胜利油田恒源电气有限责任公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "恒源电气"
+    },
+    {
+      "name": "上海中发继电器有限公司",
+      "count": 1,
+      "peer": false,
+      "group": null,
+      "hit": null
+    },
+    {
+      "name": "上海菁颖民防工程设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "上海菁颖"
+    },
+    {
+      "name": "上海蓝箭电控设备成套有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "蓝箭电控"
+    },
+    {
+      "name": "东营市国泰电力科技有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "国泰电力科技"
+    },
+    {
+      "name": "中电建成都铁塔有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "中电建武汉铁塔有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "中电装备青岛豪迈钢结构有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "青岛豪迈钢结构"
+    },
+    {
+      "name": "保定市华光泰电气设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "华光泰"
+    },
+    {
+      "name": "内蒙古通德机电设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "内蒙古通德"
+    },
+    {
+      "name": "南京大吉铁塔制造有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "厦门华电开关有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "厦门华电开关"
+    },
+    {
+      "name": "吉徽电气集团有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "吉徽电气"
+    },
+    {
+      "name": "唐山强润电杆有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "cement_pole",
+      "hit": "电杆"
+    },
+    {
+      "name": "四川川瑞电气有限公司",
+      "count": 1,
+      "peer": false,
+      "group": null,
+      "hit": null
+    }
+  ],
+  "topPeers": [
+    {
+      "name": "河南森源电气股份有限公司",
+      "count": 5,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "森源电气"
+    },
+    {
+      "name": "淮南赛力威机电设备有限责任公司",
+      "count": 5,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "赛力威"
+    },
+    {
+      "name": "四川电器集团股份有限公司",
+      "count": 4,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "四川电器集团"
+    },
+    {
+      "name": "浙江盛达铁塔有限公司",
+      "count": 3,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "青岛汇金通电力设备股份有限公司",
+      "count": 3,
+      "peer": true,
+      "group": "tower",
+      "hit": "青岛汇金通"
+    },
+    {
+      "name": "安徽宏源铁塔有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "宜昌永光电气有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "永光电气"
+    },
+    {
+      "name": "山东厚俞实业有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "厚俞实业"
+    },
+    {
+      "name": "广东中南人防工程有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广东特赛人防设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广东百通人防工程防护设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广东金盾人防工程设备有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "广州市巨安人防工程有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "人防"
+    },
+    {
+      "name": "江苏惠泽电气有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "惠泽电气"
+    },
+    {
+      "name": "河北拓普电气股份有限公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "拓普电气"
+    },
+    {
+      "name": "胜利油田恒源电气有限责任公司",
+      "count": 2,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "恒源电气"
+    },
+    {
+      "name": "上海菁颖民防工程设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "上海菁颖"
+    },
+    {
+      "name": "上海蓝箭电控设备成套有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "蓝箭电控"
+    },
+    {
+      "name": "东营市国泰电力科技有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "国泰电力科技"
+    },
+    {
+      "name": "中电建成都铁塔有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "中电建武汉铁塔有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "中电装备青岛豪迈钢结构有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "青岛豪迈钢结构"
+    },
+    {
+      "name": "保定市华光泰电气设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "华光泰"
+    },
+    {
+      "name": "内蒙古通德机电设备有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "blast_door",
+      "hit": "内蒙古通德"
+    },
+    {
+      "name": "南京大吉铁塔制造有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "tower",
+      "hit": "铁塔"
+    },
+    {
+      "name": "厦门华电开关有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "厦门华电开关"
+    },
+    {
+      "name": "吉徽电气集团有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "吉徽电气"
+    },
+    {
+      "name": "唐山强润电杆有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "cement_pole",
+      "hit": "电杆"
+    },
+    {
+      "name": "四川盛鑫源电器设备制造有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "盛鑫源电器"
+    },
+    {
+      "name": "宁夏悦成电气科技有限公司",
+      "count": 1,
+      "peer": true,
+      "group": "switchgear",
+      "hit": "悦成电气"
+    }
+  ],
+  "fuzzySearchSamples": [
+    {
+      "keyword": "铁塔",
+      "hits": 18
+    },
+    {
+      "keyword": "开关柜",
+      "hits": 33
+    },
+    {
+      "keyword": "环网柜",
+      "hits": 6
+    },
+    {
+      "keyword": "柱上开关",
+      "hits": 0
+    },
+    {
+      "keyword": "箱式变电站",
+      "hits": 30
+    },
+    {
+      "keyword": "人防门",
+      "hits": 26
+    },
+    {
+      "keyword": "水泥杆",
+      "hits": 1
+    },
+    {
+      "keyword": "钢结构",
+      "hits": 8
+    },
+    {
+      "keyword": "汇金通",
+      "hits": 3
+    },
+    {
+      "keyword": "青岛武晓",
+      "hits": 1
+    },
+    {
+      "keyword": "宏源",
+      "hits": 2
+    },
+    {
+      "keyword": "科林",
+      "hits": 1
+    },
+    {
+      "keyword": "特锐德",
+      "hits": 1
+    },
+    {
+      "keyword": "鼎力",
+      "hits": 0
+    }
+  ],
+  "amountSamples": [
+    {
+      "id": 7856,
+      "title": "2026-2027年度前海桂湾、前湾片区配电网建设项目等10kV及20kV开关柜采购（重",
+      "winner": "西门子中压开关技术（无锡）有限公司",
+      "winner_amount": 24507642,
+      "text": "24,507,642 元",
+      "raw": "中标价（万元） … 2450.7642",
+      "peer": true
+    },
+    {
+      "id": 7853,
+      "title": "2026-2027年度前海桂湾、前湾片区配电网建设项目等10kV及20kV开关柜采购（重",
+      "winner": "厦门华电开关有限公司",
+      "winner_amount": 12979858,
+      "text": "12,979,858 元",
+      "raw": "中标价（万元） … 1297.9858",
+      "peer": true
+    },
+    {
+      "id": 7909,
+      "title": "大庆工建林甸100万千瓦风电工程项目铁塔采购中标结果公告",
+      "winner": "安徽宏源铁塔有限公司",
+      "winner_amount": 12937535.25,
+      "text": "12,937,535.25 元",
+      "raw": "投标报价（元）: 12,937,535.25",
+      "peer": true
+    },
+    {
+      "id": 7958,
+      "title": "锡林浩特市给排水有限责任公司2026年箱式变电站采购项目【网上竞价】",
+      "winner": "保定市华光泰电气设备有限公司",
+      "winner_amount": 172800,
+      "text": "172,800 元",
+      "raw": "成交金额（元） … 172,800.00",
+      "peer": true
+    },
+    {
+      "id": 7916,
+      "title": "2026-2028年度一级物资集中采购A47大类线路铁塔（JC2026-WⅠ-A47-0",
+      "winner": "河北省景县宏远通讯有限公司",
+      "winner_amount": 317598,
+      "text": "317,598 元",
+      "raw": "投标报价（元）: 317,598",
+      "peer": true
+    }
+  ],
+  "dateSamples": [
+    {
+      "id": 15380,
+      "winner_date": "2026-12-22",
+      "winner": "广东百通人防工程防护设备有限公司",
+      "title": "广州建筑集团广州国际商业港、城中村改造及其他同类项目人防设备工程框架协议集中采购中标公告"
+    },
+    {
+      "id": 14150,
+      "winner_date": "2026-12-11",
+      "winner": "广东百通人防工程防护设备有限公司",
+      "title": "广州建筑集团广州国际商业港、城中村改造及其他同类项目人防设备工程框架协议集中采购中标候选"
+    },
+    {
+      "id": 8955,
+      "winner_date": "2026-11-03",
+      "winner": "",
+      "title": "2026-2028年度电动自行车充换电钢结构加工承揽集中采购项目(二次)候选人公示"
+    }
+  ],
+  "winnerSamples": [
+    {
+      "id": 15380,
+      "winner": "广东百通人防工程防护设备有限公司",
+      "winner_amount": 6489450.53,
+      "winner_date": "2026-12-22",
+      "peer": true,
+      "winner_list": [
+        "广东百通人防工程防护设备有限公司",
+        "广东金盾人防工程设备有限公司",
+        "广东特赛人防设备有限公司",
+        "广东中南人防工程有限公司",
+        "广州市巨安人防工程有限公司"
+      ],
+      "title": "广州建筑集团广州国际商业港、城中村改造及其他同类项目人防设备工程框架协议集中采购中标公告"
+    },
+    {
+      "id": 14150,
+      "winner": "广东百通人防工程防护设备有限公司",
+      "winner_amount": 6489450.53,
+      "winner_date": "2026-12-11",
+      "peer": true,
+      "winner_list": [
+        "广东百通人防工程防护设备有限公司",
+        "广东金盾人防工程设备有限公司",
+        "广东特赛人防设备有限公司",
+        "广东中南人防工程有限公司",
+        "广州市巨安人防工程有限公司"
+      ],
+      "title": "广州建筑集团广州国际商业港、城中村改造及其他同类项目人防设备工程框架协议集中采购中标候选人公"
+    },
+    {
+      "id": 8136,
+      "winner": "青岛武晓集团股份有限公司",
+      "winner_amount": null,
+      "winner_date": "2026-11-03",
+      "peer": true,
+      "winner_list": [
+        "青岛武晓集团股份有限公司",
+        "温州泰昌铁塔制造有限公司",
+        "山东华安铁塔有限公司",
+        "江苏电力装备有限公司",
+        "青岛东方铁塔股份有限公司",
+        "南京大吉铁塔制造有限公司",
+        "重庆瑜煌电力设备制造有限公司",
+        "中电建武汉铁塔有限公司",
+        "江苏华电铁塔制造有限公司",
+        "中电建成都铁塔有限公司",
+        "河北宁强钢构集团有限公司",
+        "中电装备青岛豪迈钢结构有限公司",
+        "浙江盛达铁塔有限公司",
+        "湖州飞剑杆塔制造有限公司",
+        "山东齐星铁塔有限公司",
+        "重庆江电电力设备有限公司",
+        "青岛汇金通电力设备股份有限公司",
+        "江苏翔宇电力装备制造有限公司",
+        "重庆顺泰铁塔制造有限公司",
+        "青岛强力钢结构有限公司",
+        "江苏齐天铁塔制造有限公司",
+        "重庆广仁能源装备股份有限公司",
+        "山东建兴铁塔制造有限公司"
+      ],
+      "title": "国家电网有限公司2026年特高压项目第五次材料公开招标采购中标公告"
+    },
+    {
+      "id": 7837,
+      "winner": "淮南赛力威机电设备有限责任公司",
+      "winner_amount": null,
+      "winner_date": "2026-11-03",
+      "peer": true,
+      "winner_list": [
+        "淮南赛力威机电设备有限责任公司"
+      ],
+      "title": "淮南矿业（集团）有限责任公司朱集东煤矿、选煤分公司高、低压开关柜中标公告"
+    },
+    {
+      "id": 7972,
+      "winner": "宁波甬金防护设备有限公司",
+      "winner_amount": null,
+      "winner_date": "2026-11-02",
+      "peer": true,
+      "winner_list": [
+        "宁波甬金防护设备有限公司"
+      ],
+      "title": "中铁建设华东公司温州原创厂房人防门采购中标公告"
+    }
+  ],
+  "excludedSamples": {
+    "negative": [
+      {
+        "id": 3239,
+        "title": "望秋立交停车场充电桩项目箱式变电站采购废标公告"
+      },
+      {
+        "id": 3269,
+        "title": "机电-南站空调系统-箱式变电站机电-南站空调系统-箱式变电站开标记录"
+      },
+      {
+        "id": 3277,
+        "title": "T1地运楼及南头抽水站箱式变电站更新改造项目流标公告"
+      },
+      {
+        "id": 3413,
+        "title": "110kV国际机场变电站高低压设备（含110kV固国Ⅱ线）定检项目流标公告"
+      },
+      {
+        "id": 3438,
+        "title": "南湖校区110kV变电站电力增容工程监理评标结果公示"
+      },
+      {
+        "id": 4659,
+        "title": "铁塔能源上海分公司2026年北区某高校车辆供电终端采购项目失败公示"
+      },
+      {
+        "id": 4663,
+        "title": "茂名铁塔2026年临河构筑物洪水影响评价报告小额采购项目（第二次）询价失败公告"
+      },
+      {
+        "id": 4674,
+        "title": "茂名铁塔2026年临河构筑物洪水影响评价报告小额采购项目询价失败公告"
+      },
+      {
+        "id": 4681,
+        "title": "铁塔智联2026年国家级博士后科研工作站改造服务采购项目询比失败公告"
+      },
+      {
+        "id": 4702,
+        "title": "湖南铁塔2026年度室外一体化机柜产品空档期采购项目（第2次）失败公告"
+      },
+      {
+        "id": 5511,
+        "title": "2026年某单位JFSC平台技术服务项目 询比失败公告"
+      },
+      {
+        "id": 6122,
+        "title": "中铁建设总承包公司人防门采购（南京站东夹心地房屋还建）资格预审结果通知书"
+      }
+    ],
+    "nonTarget": [
+      {
+        "id": 3198,
+        "title": "兵团水电集团钢结构事业部第一师一团工业园区2x30MW背压机项目-风道燃烧器系统招标招标结果"
+      },
+      {
+        "id": 3207,
+        "title": "年产3万根超高性能混凝土电杆扩建项目1#厂房接建建设工程城建档案验收（年产3万根超高性能混凝土电杆扩建项目1#厂房接建）"
+      },
+      {
+        "id": 3208,
+        "title": "年产3万根超高性能混凝土电杆扩建项目1#厂房接建建设工程规划条件核实验收（年产3万根超高性能混凝土电杆扩建项目1#厂房接建）"
+      },
+      {
+        "id": 3218,
+        "title": "钢结构公司-服务-重遵扩容项目21标竣工文件咨询服务采购-（基建工程服务-咨询服务）-一般性询比-标准合同2026101414"
+      },
+      {
+        "id": 3243,
+        "title": "新建南通至宁波高速铁路宁波枢代建相关工程国铁集团管理甲供物资（普速道岔）招标中标候选人公示"
+      },
+      {
+        "id": 3244,
+        "title": "广州东站改造及广州东至新塘五六线工程2026年国铁集团管理甲供物资（接触网零部件）招标中标候选人公示"
+      },
+      {
+        "id": 3245,
+        "title": "新建南通至宁波高速铁路苏州北代建段通信光缆国铁集团管理甲供物资招标中标候选人公示"
+      },
+      {
+        "id": 3247,
+        "title": "新建合肥至安庆铁路引入合肥枢纽相关工程混凝土轨枕、电力电缆、调度集中系统CTC、列控中心、计算机联锁设备中标候选人公示"
+      },
+      {
+        "id": 3249,
+        "title": "黔桂铁路广西段增建二线工程中标候选人公示"
+      },
+      {
+        "id": 3250,
+        "title": "新建文山至蒙自铁路工程国铁集团管理甲供物资（轨枕、接触网导线、承力索、钢轨扣配件、道岔）采购招标中标候选人公示"
+      },
+      {
+        "id": 3251,
+        "title": "2026年充电项目施工集中选商-临时"
+      },
+      {
+        "id": 3254,
+        "title": "中国电建水电十局矿业公司莫桑比克煤矿箱式变电站配件采购项目 成交结果公示"
+      },
+      {
+        "id": 3271,
+        "title": "10号楼箱式变电站设备维修更换工程结果公示"
+      },
+      {
+        "id": 3275,
+        "title": "10号楼箱式变电站设备维修更换工程候选人公示"
+      },
+      {
+        "id": 3293,
+        "title": "某单位高压箱式变电站物资采购 及安装项目采购结果公示（2026-JJDDCA-W4008）"
+      },
+      {
+        "id": 3309,
+        "title": "箱式变电站安装工程采购结果公示（2026-JLZLAG-G3008）"
+      },
+      {
+        "id": 3311,
+        "title": "富裕至嫩江至加格达奇铁路改造工程国铁集团管理甲供物资牵引变电设备采购中标候选人公示"
+      },
+      {
+        "id": 3312,
+        "title": "新建合肥至福州铁路上饶动车组存车场工程国铁集团管理甲供物资2026年第五批次混凝土轨枕中标候选人公示"
+      },
+      {
+        "id": 3313,
+        "title": "董家口至五莲铁路及胶新铁路扩能改造工程国铁集团管理甲供物资桥梁支座中标候选人公示"
+      },
+      {
+        "id": 3314,
+        "title": "新建成都至达州至万州铁路南充北站、遂宁站既有线改造及相关工程（贯通地线）中标候选人公示"
+      },
+      {
+        "id": 3315,
+        "title": "新建衢州至丽水铁路松阳至丽水段（轨道车辆）招标中标候选人公示"
+      },
+      {
+        "id": 3316,
+        "title": "新建西安至安康高速铁路国铁集团管理甲供物资(信号设备)招标中标候选人公示"
+      },
+      {
+        "id": 3317,
+        "title": "新建咸宁铁路物流基地工程国铁集团管理甲供物资招标中标候选人公示"
+      },
+      {
+        "id": 3318,
+        "title": "新建重庆至昆明高速铁路（轨道车辆）中标候选人公示"
+      },
+      {
+        "id": 3319,
+        "title": "新建上海至南通铁路太仓至四团段国铁集团管理甲供物资（灾害监测系统、地震预警监测系统）招标中标候选人公示"
+      }
+    ]
+  },
+  "competitors": {
+    "file": "tools/lib/competitors.js",
+    "groups": 7,
+    "aliases": 207,
+    "self": [
+      "河南鼎力杆塔",
+      "鼎力杆塔",
+      "河南鼎力"
+    ],
+    "notPeer": [
+      "中国铁塔",
+      "铁塔能源",
+      "铁塔智联"
+    ]
+  },
+  "files": {
+    "awards": "app/assets/data/awards.json",
+    "awardsBytes": 95135,
+    "awardsKB": 92.91
+  },
+  "regenerate": "node tools/export-awards.js",
+  "notes": [
+    "只收「我们做的产品」的中标/成交/中标候选人记录；流标/终止/更正/资格预审等负面公告、施工/服务/材料/配件/其他行业、中国铁塔项目 不收。",
+    "winner 覆盖率 = 非空 winner 行数 / 总行数；部分中标公告正文为空或仅乱码，标题明确是产品中标但抽不到中标单位时保留并留空 winner。",
+    "winner_date 取公告 published_at（发标日期）；缺失时从正文公示/发布日期回退；非中标通知书落款日期。",
+    "winner_amount 为数字（元）；费率类（如 中标费率 78.5%）金额为 null，见 price_note。",
+    "peer=true 表示至少一个中标单位命中兄弟厂家名单；winner 优先取首个命中的兄弟厂家，否则取首个中标单位（含鼎力自身，self_won=true 时 peer=false 除非另有同行）。"
+  ]
+}
