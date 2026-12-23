@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "time": "08:10",
+  "time": "08:00",
   "days": 1,
-  "source": "github-actions",
-  "taskEnabled": false,
+  "source": "embedded-scheduler",
+  "taskEnabled": true,
   "scheduler": {
-    "expr": "10 0 * * *",
+    "expr": "0 8 * * *",
     "graceMs": 7200000,
     "running": false,
     "engine": "github-actions"
