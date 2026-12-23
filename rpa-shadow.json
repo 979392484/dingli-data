@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:18:16.828Z",
+ "generatedAt": "2026-12-23T23:35:12.671Z",
  "version": 2,
  "phase": "shadow_test",
  "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
@@ -37,18 +37,18 @@
   "cooldown": "指数冷却：连续风控 → 熔断 → 冷却 1 小时起、每多触发一轮翻倍、封顶 24 小时；冷却结束先放 1 次试探请求，成功即恢复。"
  },
  "metrics": {
-  "requests": 12,
-  "success": 7,
+  "requests": 10,
+  "success": 5,
   "failed": 0,
   "captchaCount": 0,
   "loginCount": 0,
-  "fetched": 16,
+  "fetched": 26,
   "kept": 4,
-  "filtered": 12,
+  "filtered": 22,
   "dupSkipped": 0,
   "sources": 11,
   "enabledSources": 1,
-  "lastRunAt": "2026-12-23T18:18:16.438Z",
+  "lastRunAt": "2026-12-23T02:31:27.501Z",
   "budgetUsedToday": 4,
   "budgetTotalToday": 18,
   "budgetDate": "2026-12-24"
@@ -172,7 +172,7 @@
      }
     ],
     "cooldownUntil": "2026-12-23T19:41:53.859Z",
-    "nextRunAt": "2026-12-23T19:41:53.859Z",
+    "nextRunAt": "",
     "intervalMinutes": 180,
     "dailyBudget": 6,
     "usedToday": 0,
@@ -354,18 +354,18 @@
     "requestsPerRun": 2
    },
    "lastRun": {
-    "runId": "rpa-20261223181805-bdc43b",
-    "startedAt": "2026-12-23T18:18:05.154Z",
-    "finishedAt": "2026-12-23T18:18:16.438Z",
+    "runId": "rpa-20261223023123-1dfa2e",
+    "startedAt": "2026-12-23T02:31:23.267Z",
+    "finishedAt": "2026-12-23T02:31:27.501Z",
     "state": "ok",
-    "requests": 4,
-    "success": 4,
+    "requests": 2,
+    "success": 2,
     "failed": 0,
     "captchaCount": 0,
     "loginCount": 0,
-    "fetched": 0,
+    "fetched": 10,
     "kept": 0,
-    "filtered": 0,
+    "filtered": 10,
     "dupSkipped": 0,
     "stopReason": "",
     "error": ""
@@ -534,7 +534,7 @@
   {
    "runId": "rpa-20261223181805-bdc43b",
    "sourceKey": "chinabidding",
-   "sourceName": "中国采购与招标网（招标公告+中标公示）",
+   "sourceName": "chinabidding",
    "startedAt": "2026-12-23T18:18:05.154Z",
    "finishedAt": "2026-12-23T18:18:16.438Z",
    "state": "ok",
@@ -554,8 +554,8 @@
     "until": null,
     "failStreak": 0,
     "lastError": "",
-    "cooldownMs": 3600000,
     "strikes": 0,
+    "cooldownMs": 3600000,
     "nextCooldownMs": 3600000
    },
    "requests_log": [
