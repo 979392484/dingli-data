@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:54:26.410Z",
+ "generatedAt": "2026-12-23T18:18:16.828Z",
  "version": 2,
  "phase": "shadow_test",
  "notice": "第一阶段仅后台影子测试：RPA/Scrapling 通道独立运行，数据不进入一线项目库、不替换标准接口主通道；由管理员评估后再决定是否切换。",
@@ -48,10 +48,10 @@
   "dupSkipped": 0,
   "sources": 11,
   "enabledSources": 1,
-  "lastRunAt": "2026-12-23T11:54:26.240Z",
-  "budgetUsedToday": 6,
+  "lastRunAt": "2026-12-23T18:18:16.438Z",
+  "budgetUsedToday": 4,
   "budgetTotalToday": 18,
-  "budgetDate": "2026-12-23"
+  "budgetDate": "2026-12-24"
  },
  "sources": [
   {
@@ -324,39 +324,39 @@
     "cooldownMs": 3600000
    },
    "explain": {
-    "summary": "今日请求预算已用完（6/6 次），明天自动恢复。",
+    "summary": "正常：每 360 分钟最多跑 1 次，每次最多 1 个关键词 × 2 页；上次 2026-12-24 02:18。",
     "reason": "",
     "lastHits": [
      {
       "word": "HTTP_405",
-      "ctx": "页面标题：405；405 {\"traceid\":\"7b3975a817980268564416856e70ed\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-C/sVg4PyUtY1BBnv+c9tyscomaJp9Dk7OsX2TwMExUsXycI6avMtl94+5emeaGzNF418C6likPx4AO1",
-      "at": "2026-12-23T11:54:16.561Z",
+      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfb17980498866802822e6089\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-pIEv23gQ2kPAEHXh75463/Krz2K0AqzRsMPIqOkWaQ3Hr82Bb2gkKhc3i7CYoCkuMbpgnrrk1g7IagL",
+      "at": "2026-12-23T18:18:06.806Z",
       "url": "https://www.chinabidding.cn/zbxx/zbgg/1.html"
      },
      {
       "word": "HTTP_405",
-      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfc17980268596691609e4e8c\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-iV+/vDeTl2qlRWGtJ8F1MLXznjYYOTJKJ5dJaATbHNL8WGXBolQbPzJ67RiNIlzjDY0A0CeGI5wyltJ",
-      "at": "2026-12-23T11:54:19.790Z",
+      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfd17980498898946797e6351\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-VixBG4WCGENLbfWHNbF20l1n841ePIgRTUId8U4JWEFYsSSkNsm++rZ1oZmlGivP76/u/3G3xmFcFM5",
+      "at": "2026-12-23T18:18:10.018Z",
       "url": "https://www.chinabidding.cn/zbxx/zbgg/2.html"
      },
      {
       "word": "HTTP_405",
-      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfc17980268628951706e4e8c\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-/R+9G/DLUiBAabESJYHW13N6X3Pt6yAoX1swybTNGbTqMKsbuwfOGCNiYdJjCQVQlzWDKQ2QHlGakQq",
-      "at": "2026-12-23T11:54:23.015Z",
+      "ctx": "页面标题：405；405 {\"traceid\":\"276aedfd17980498931046820e6351\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-gZvlUHev2Ptcv9cjXRmCmx/Un1MaSIwKDf4HMUz7yNmEHJINqejGlXjQtXUbdG41YtNy5GwoTGKj7nM",
+      "at": "2026-12-23T18:18:13.227Z",
       "url": "https://www.chinabidding.cn/zbxx/zbgs/1.html"
      }
     ],
     "cooldownUntil": "",
-    "nextRunAt": "2026-12-23T17:54:26.240Z",
+    "nextRunAt": "2026-12-24T00:18:16.438Z",
     "intervalMinutes": 360,
     "dailyBudget": 6,
-    "usedToday": 6,
+    "usedToday": 4,
     "requestsPerRun": 2
    },
    "lastRun": {
-    "runId": "rpa-20261223115414-37f107",
-    "startedAt": "2026-12-23T11:54:14.681Z",
-    "finishedAt": "2026-12-23T11:54:26.240Z",
+    "runId": "rpa-20261223181805-bdc43b",
+    "startedAt": "2026-12-23T18:18:05.154Z",
+    "finishedAt": "2026-12-23T18:18:16.438Z",
     "state": "ok",
     "requests": 4,
     "success": 4,
@@ -370,7 +370,7 @@
     "stopReason": "",
     "error": ""
    },
-   "lastRunAt": "2026-12-23T11:54:26.240Z",
+   "lastRunAt": "2026-12-23T18:18:16.438Z",
    "notes": "2026-12-23 按用户要求改为**公开列表模式（未登录、不碰账号）**并把本来源作为 RPA 唯一启用的采集重点：新增 chinabidding 专用适配器读 a[title] 完整标题 + 地区/分类/日期，同时在招标公告 /zbxx/zbgg/{page}.html 与中标公示 /zbxx/zbgs/{page}.html 两个栏目采集（listUrls）；限速 8–15s、每轮每栏目最多 2 页。详情页实测公开可见标题/地区/时间，但正文与招标编号等需注册登录（页面显示「以下内容，如需查看详细内容，请先 免费注册…登录后查看」），因此 detailLimit=0 不抓正文，样本标记 detailRestricted。2026-12-15 实测：robots 允许、无需登录验证码、静态 HTML 表格；标题曾被 generic_html 截断约 30 字（现由 a[title] 解决）。无关键词搜索，与电力/铁塔/物资相关的条目占比低，需清洗规则按产品词过滤。"
   },
   {
@@ -532,11 +532,11 @@
  ],
  "runs": [
   {
-   "runId": "rpa-20261223115414-37f107",
+   "runId": "rpa-20261223181805-bdc43b",
    "sourceKey": "chinabidding",
    "sourceName": "中国采购与招标网（招标公告+中标公示）",
-   "startedAt": "2026-12-23T11:54:14.681Z",
-   "finishedAt": "2026-12-23T11:54:26.240Z",
+   "startedAt": "2026-12-23T18:18:05.154Z",
+   "finishedAt": "2026-12-23T18:18:16.438Z",
    "state": "ok",
    "requests": 4,
    "success": 4,
@@ -556,6 +556,85 @@
     "lastError": "",
     "cooldownMs": 3600000,
     "strikes": 0,
+    "nextCooldownMs": 3600000
+   },
+   "requests_log": [
+    {
+     "at": "2026-12-23T18:18:06.806Z",
+     "url": "https://www.chinabidding.cn/zbxx/zbgg/1.html",
+     "status": 405,
+     "latencyMs": 1650,
+     "attempt": 0,
+     "ok": true,
+     "reason": "HTTP_405",
+     "hits": [],
+     "title": "405",
+     "snippet": "405 {\"traceid\":\"276aedfb17980498866802822e6089\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-pIEv23gQ2kPAEHXh75463/Krz2K0AqzRsMPIqOkWaQ3Hr82Bb2gkKhc3i7CYoCkuMbpgnrrk1g7IagL"
+    },
+    {
+     "at": "2026-12-23T18:18:10.018Z",
+     "url": "https://www.chinabidding.cn/zbxx/zbgg/2.html",
+     "status": 405,
+     "latencyMs": 206,
+     "attempt": 0,
+     "ok": true,
+     "reason": "HTTP_405",
+     "hits": [],
+     "title": "405",
+     "snippet": "405 {\"traceid\":\"276aedfd17980498898946797e6351\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-VixBG4WCGENLbfWHNbF20l1n841ePIgRTUId8U4JWEFYsSSkNsm++rZ1oZmlGivP76/u/3G3xmFcFM5"
+    },
+    {
+     "at": "2026-12-23T18:18:13.227Z",
+     "url": "https://www.chinabidding.cn/zbxx/zbgs/1.html",
+     "status": 405,
+     "latencyMs": 206,
+     "attempt": 0,
+     "ok": true,
+     "reason": "HTTP_405",
+     "hits": [],
+     "title": "405",
+     "snippet": "405 {\"traceid\":\"276aedfd17980498931046820e6351\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-gZvlUHev2Ptcv9cjXRmCmx/Un1MaSIwKDf4HMUz7yNmEHJINqejGlXjQtXUbdG41YtNy5GwoTGKj7nM"
+    },
+    {
+     "at": "2026-12-23T18:18:16.438Z",
+     "url": "https://www.chinabidding.cn/zbxx/zbgs/2.html",
+     "status": 405,
+     "latencyMs": 208,
+     "attempt": 0,
+     "ok": true,
+     "reason": "HTTP_405",
+     "hits": [],
+     "title": "405",
+     "snippet": "405 {\"traceid\":\"276aedfd17980498963126850e6351\",\"lang\":\"cn\"} {\"_waf_3d7faf79\":\"1-8GiDXR2YiekIIo8MhD9Ms7PySoDBLcwwrXSaw5gRcA0DQt3L2jfataOoJyPLKwPGHYJBkDFGhBRPKOO"
+    }
+   ],
+   "samples": []
+  },
+  {
+   "runId": "rpa-20261223115414-37f107",
+   "sourceKey": "chinabidding",
+   "sourceName": "chinabidding",
+   "startedAt": "2026-12-23T11:54:14.681Z",
+   "finishedAt": "2026-12-23T11:54:26.240Z",
+   "state": "ok",
+   "requests": 4,
+   "success": 4,
+   "failed": 0,
+   "captchaCount": 0,
+   "rateLimited": 0,
+   "fetched": 0,
+   "kept": 0,
+   "filtered": 0,
+   "dupSkipped": 0,
+   "stopReason": "",
+   "error": "",
+   "circuit": {
+    "state": "closed",
+    "until": null,
+    "failStreak": 0,
+    "lastError": "",
+    "strikes": 0,
+    "cooldownMs": 3600000,
     "nextCooldownMs": 3600000
    },
    "requests_log": [
