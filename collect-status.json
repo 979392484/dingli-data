@@ -11,7 +11,7 @@
     "engine": "github-actions"
   },
   "nextRunAt": "2026-12-24 08:10",
-  "lastRunAt": "2026-12-23 13:33:30",
+  "lastRunAt": "2026-12-23 14:19:15",
   "lastResult": 0,
   "taskExists": false,
   "config": {
@@ -22,22 +22,22 @@
     "updatedBy": "local"
   },
   "lastCollect": {
-    "at": "2026-12-23 13:28:15",
+    "at": "2026-12-23 14:10:42",
     "requests": 105,
     "fetched": 0,
     "added": 0,
     "failed": 105
   },
   "lastDetail": {
-    "at": "2026-12-23 13:33:25",
+    "at": "2026-12-23 14:19:14",
     "added": 0
   },
   "taskError": "spawnSync powershell ENOENT",
   "ok": true,
   "lastPublish": {
     "ok": false,
-    "at": "2026-12-23 10:51:26",
-    "localVersion": "f5aa2772d3",
+    "at": "2026-12-23 12:35:37",
+    "localVersion": "dc9b66ae8d",
     "message": "发布凭据不可用：WorkBuddy 需要重新生成凭据（在客户端发一条消息即可）"
   },
   "lastFailedSteps": []

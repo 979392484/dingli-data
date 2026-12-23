@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 13:33:31",
+  "generatedAt": "2026-12-23 14:19:17",
   "note": "兄弟厂家（同行/竞品制造商）名单。由 tools/lib/competitors.js 维护，export-awards.js 生成；aliases 为包含匹配片段；通用行业词（铁塔/杆塔/电杆/人防/钢结构/网架 等）用于兜底新厂商。",
   "self": [
     "河南鼎力杆塔",
