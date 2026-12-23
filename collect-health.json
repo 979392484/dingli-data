@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-23T04:33:04.185Z",
+    "generatedAt": "2026-12-23T05:33:29.261Z",
     "total": 1261,
     "rawTotal": 6806,
     "withUrl": 1261,
@@ -12,9 +12,9 @@
   "completeness": {
     "total": 1261,
     "bidDeadline": 1261,
-    "bidStart": 287,
-    "docDeadline": 137,
-    "budget": 28,
+    "bidStart": 394,
+    "docDeadline": 234,
+    "budget": 29,
     "body": 1255,
     "region": 1258,
     "sourceUrl": 1261

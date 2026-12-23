@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23 04:51:15",
+  "generatedAt": "2026-12-23 13:33:31",
   "db": "data/app.db · tenders",
-  "totalInDb": 6835,
+  "totalInDb": 6833,
   "selection": {
-    "rejectReasonAward": 546,
-    "extraByTitleKeyword": 1,
+    "rejectReasonAward": 549,
+    "extraByTitleKeyword": 0,
     "extraByTextKeywordOnlyIgnored": 1471,
-    "negativeTitleExcluded": 66,
-    "nonTargetExcluded": 354,
+    "negativeTitleExcluded": 67,
+    "nonTargetExcluded": 355,
     "kept": 127
   },
   "counts": {
@@ -1037,8 +1037,8 @@
   },
   "files": {
     "awards": "app/assets/data/awards.json",
-    "awardsBytes": 95180,
-    "awardsKB": 92.95
+    "awardsBytes": 95780,
+    "awardsKB": 93.54
   },
   "regenerate": "node tools/export-awards.js",
   "notes": [
